@@ -7,7 +7,7 @@ _https://thingspeak.com/pages/learn_more_
 
 ## The Things Network
 https://www.thethingsnetwork.org/
-
+_A global collaborative Internet of Things ecosystem that creates networks, devices and solutions using LoRaWAN®._
 
 ### Resources
 
