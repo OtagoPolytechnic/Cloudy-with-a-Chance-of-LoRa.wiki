@@ -1,0 +1,1 @@
+Add links and info for hardware
