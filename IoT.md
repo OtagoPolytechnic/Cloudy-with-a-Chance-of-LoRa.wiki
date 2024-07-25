@@ -7,7 +7,9 @@ _https://thingspeak.com/pages/learn_more_
 
 ## The Things Network
 https://www.thethingsnetwork.org/
-_A global collaborative Internet of Things ecosystem that creates networks, devices and solutions using LoRaWAN®._
+
+_A global collaborative Internet of Things ecosystem that creates networks, devices and solutions using LoRaWAN®._\
+The Things Network uses LoRaWAN to connect and communicate small packets of data such as sensor data, making it the best use-case for our weather station. 
 
 ### Resources
 
