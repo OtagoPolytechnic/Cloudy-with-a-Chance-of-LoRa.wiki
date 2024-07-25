@@ -5,6 +5,9 @@ Internet of Things is when a large number of devices are connected to the Intern
 ![image](https://github.com/user-attachments/assets/31a50a9e-b79d-4780-b824-7942e8ee125e)\
 _https://thingspeak.com/pages/learn_more_
 
+## The Things Network
+https://www.thethingsnetwork.org/
+
 
 ### Resources
 
