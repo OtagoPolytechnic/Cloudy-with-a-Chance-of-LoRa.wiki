@@ -1,1 +1,3 @@
-List all possible sensors links and there usage
+List all possible sensors links and their usage
+
+Anemometer - wind speed
