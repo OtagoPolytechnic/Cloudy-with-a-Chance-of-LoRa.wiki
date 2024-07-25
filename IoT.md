@@ -8,4 +8,5 @@ _https://thingspeak.com/pages/learn_more_
 
 ### Resources
 
+Thingspeak is a platform that provides data anal
 https://thingspeak.com/
