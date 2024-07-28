@@ -3,7 +3,7 @@ List all possible sensors links and their usage
 - Anemometer - wind speed
 
 - Barometric - pressure sensors 
-https://www.jaycar.co.nz/duinotech-arduino-compatible-barometric-pressure-sensor/p/XC3702\
+https://www.jaycar.co.nz/duinotech-arduino-compatible-barometric-pressure-sensor/p/XC3702 \
 Features:\
     0.01hPa and 0.1 degree accuracy (altitude accuracy about 1m)\
     Libraries available to given direct altitude readout\
