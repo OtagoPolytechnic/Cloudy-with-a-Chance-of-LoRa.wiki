@@ -4,14 +4,14 @@ List all possible sensors links and their usage
 
 ### Barometric - pressure sensors 
 https://www.jaycar.co.nz/duinotech-arduino-compatible-barometric-pressure-sensor/p/XC3702 \
-Features:\
+Features:
 *     0.01hPa and 0.1 degree accuracy (altitude accuracy about 1m)
 *     Libraries available to given direct altitude readout
 *     Tiny module size
 *     Fully calibrated
 
 https://www.mindkits.co.nz/store/p/8411-Barometric-Pressure-Sensor-BMP180-Breakout.aspx \
-Features:\
+Features:
 *  Digital two wire (I²C, TWI, “Wire”) interface
 *     Wide barometric pressure range
 *     Flexible supply voltage range (1.8V to 3.6V)
