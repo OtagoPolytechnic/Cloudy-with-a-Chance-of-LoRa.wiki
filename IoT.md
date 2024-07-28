@@ -12,7 +12,7 @@ LoRaWAN is a wireless communication protocol designed for long-range communicati
 Our weather station will be equipped with various sensors (_tbc_) and it can transmit data wirelessly via LoRaWAN:
 * Sensor Integration: Each sensor node collects weather data and sends it to nearby LoRaWAN gateways.
 * Network Infrastructure: Gateways forward data to a central server, which manages communication.
-* LoRaWAN's long range are beneficial for deploying our weather stations, with the possibility to collaborate with nearby schools. 
+* LoRaWAN's long range is beneficial for deploying our weather stations, with the possibility to collaborate with nearby schools. 
 
 ## The Things Network
 https://www.thethingsnetwork.org/
