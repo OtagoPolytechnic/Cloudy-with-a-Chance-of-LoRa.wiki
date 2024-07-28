@@ -1,1 +1,1 @@
-Welcome to the Cloudy-with-a-Chance-of-LoRa wiki!
+The goal of this project is to build a weather station that fits the requirements set out by our lecturer. We are ustilising the [LoRaWAN and Internet of Things](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/wiki/IoT) to collect and send our sensor data to somewhere we can process the data. 
