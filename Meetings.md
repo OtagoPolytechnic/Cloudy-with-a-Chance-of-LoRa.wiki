@@ -11,3 +11,6 @@ Talk to Martin about sensors.
 Investigate the roof. Rob?
 
 What kind of gateway do we want?
+
+## Meeting notes 29/07
+
