@@ -10,6 +10,7 @@ Features:
 * Tiny module size
 * Fully calibrated
 
+This sensor seems like it meets the requirements the best:\
 https://www.mindkits.co.nz/store/p/8411-Barometric-Pressure-Sensor-BMP180-Breakout.aspx \
 Features:
 * Digital two wire (I²C, TWI, “Wire”) interface
