@@ -3,6 +3,12 @@ List all possible sensors links and their usage
 - Anemometer - wind speed
 
 - Barometric - pressure sensors 
+https://www.jaycar.co.nz/duinotech-arduino-compatible-barometric-pressure-sensor/p/XC3702\
+Features:\
+    0.01hPa and 0.1 degree accuracy (altitude accuracy about 1m)\
+    Libraries available to given direct altitude readout\
+    Tiny module size\
+    Fully calibrated
 
 - UV Sensor  
 This can be used for detecting uv radiation and will be useful for advising Sunburn risk to help avoid the longterm risk of Skin Cancer.
