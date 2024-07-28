@@ -5,21 +5,21 @@ List all possible sensors links and their usage
 ### Barometric - pressure sensors 
 https://www.jaycar.co.nz/duinotech-arduino-compatible-barometric-pressure-sensor/p/XC3702 \
 Features:
-*     0.01hPa and 0.1 degree accuracy (altitude accuracy about 1m)
-*     Libraries available to given direct altitude readout
-*     Tiny module size
-*     Fully calibrated
+* 0.01hPa and 0.1 degree accuracy (altitude accuracy about 1m)
+* Libraries available to given direct altitude readout
+* Tiny module size
+* Fully calibrated
 
 https://www.mindkits.co.nz/store/p/8411-Barometric-Pressure-Sensor-BMP180-Breakout.aspx \
 Features:
-*  Digital two wire (I²C, TWI, “Wire”) interface
-*     Wide barometric pressure range
-*     Flexible supply voltage range (1.8V to 3.6V)
-*     Ultra-low power consumption
-*     Low noise measurements
-*     Factory-calibrated
-*     Includes temperature sensor
-*     Low-profile with a small footprint
+* Digital two wire (I²C, TWI, “Wire”) interface
+* Wide barometric pressure range
+* Flexible supply voltage range (1.8V to 3.6V)
+* Ultra-low power consumption
+* Low noise measurements
+* Factory-calibrated
+* Includes temperature sensor
+* Low-profile with a small footprint
 
 ### UV Sensor  
 This can be used for detecting uv radiation and will be useful for advising Sunburn risk to help avoid the longterm risk of Skin Cancer.\
