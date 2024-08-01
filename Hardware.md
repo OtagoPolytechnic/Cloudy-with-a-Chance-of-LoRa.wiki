@@ -25,7 +25,7 @@ After that you can test the code!
 Upload the Adafruit Board via this link: https://learn.adafruit.com/adafruit-feather-32u4-bluefruit-le/setup \
 Under libraries in your IDE select Arduino AVR boards and install.\
 There is some startup code at https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/commit/3bc8c4a1a3944b14ba820b6ea63a7c25c0000499 \
-In the arduino library ubder MCCI_LoRaWAN_LMIC_library/project_config/lmic_project_config.h comment out `#define CFG_us915` 1 and uncomment `#define CFG_au915 1` \
+In the arduino library under MCCI_LoRaWAN_LMIC_library/project_config/lmic_project_config.h comment out `#define CFG_us915` 1 and uncomment `#define CFG_au915 1` \
 The library is at https://github.com/mcci-catena/arduino-lmic
 
 In the code, the following needs updated:\
@@ -58,4 +58,4 @@ After this, the device should register in TTN.\
 
 ![H59eec206d363409686c79df88ff8dcb3V](https://github.com/user-attachments/assets/130a25fe-c690-4df0-b542-6d2148d44fc4)
 
-In the arduino library ubder MCCI_LoRaWAN_LMIC_library/project_config/lmic_project_config.h add the line `#define hal_init LMICHAL_init` to the end of the file
+In the arduino library under MCCI_LoRaWAN_LMIC_library/project_config/lmic_project_config.h add the line `#define hal_init LMICHAL_init` to the end of the file
