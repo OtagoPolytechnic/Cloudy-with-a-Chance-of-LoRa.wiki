@@ -36,7 +36,10 @@ These values can be found on The Things Network application under the device you
 
 ![image](https://github.com/user-attachments/assets/3ee44c43-983a-4147-ba81-68e90ed52c6a)
 
-Change these values to match the device you want to link it to.
+Change these values to match the device you want to link it to. \
+Change AppEUI to lsb \
+Change DevEUI to lsb \
+Change Appkey to msb \
 
 Go to File -> Preferences and select verbose output during upload.\
 ![image](https://github.com/user-attachments/assets/850b5fbd-3f15-4fcc-b436-5f7cf4df0f7d)
