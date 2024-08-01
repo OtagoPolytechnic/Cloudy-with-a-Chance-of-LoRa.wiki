@@ -54,7 +54,7 @@ After this, the device should register in TTN.\
 ![image](https://github.com/user-attachments/assets/207d67d9-7091-46ac-9b09-6a3a23746afa)
 
 
-#TTGO Lora
+# TTGO Lora
 
 ![H59eec206d363409686c79df88ff8dcb3V](https://github.com/user-attachments/assets/130a25fe-c690-4df0-b542-6d2148d44fc4)
 
