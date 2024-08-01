@@ -1,7 +1,7 @@
 List all possible sensors links and their usage
 
 ### Anemometer - wind speed
-
+ Direction
 ### Barometric - pressure sensors 
 https://www.jaycar.co.nz/duinotech-arduino-compatible-barometric-pressure-sensor/p/XC3702 \
 Features:
