@@ -10,7 +10,7 @@ For more information view https://werner.rothschopf.net/202006_lora_radio_node_v
 
 # Adafruit 32u4 
 Documented in [Issue #9](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/issues/9) \
-How to connect:\
+How to connect:
 ## The Things Network:
 Log in with the Polytech's IoT account.\
 Access the Things Stack Sandbox and under applications select _polytech-weather-station_.\
