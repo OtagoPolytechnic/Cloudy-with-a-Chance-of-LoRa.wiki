@@ -8,7 +8,7 @@ For more information view https://werner.rothschopf.net/202006_lora_radio_node_v
 ## PINOUT
 ![image](https://github.com/user-attachments/assets/9a7414a0-1142-48fb-a367-c5485e6372cf)
 
-# Adafruit 32u4 
+# Adafruit 32u4 [CO2](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/wiki/CO2-Requirements)
 Documented in [Issue #9](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/issues/9) \
 How to connect:
 ## The Things Network:
