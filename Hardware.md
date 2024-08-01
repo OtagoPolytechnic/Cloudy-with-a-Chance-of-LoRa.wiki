@@ -32,7 +32,7 @@ In the code, the following needs updated:\
 `static const u1_t PROGMEM APPEUI[8]={ 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 };`\
 `static const u1_t PROGMEM DEVEUI[8]={ 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00};`\
 `static const u1_t PROGMEM APPKEY[16] = { 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0, 0xA0};`\
-These values can be found on The Things Network application under the device you added. \
+These values can be found on The Things Network application under the device you added. 
 * Change AppEUI to lsb 
 * Change DevEUI to lsb 
 * Change Appkey to msb 
