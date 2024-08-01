@@ -2,6 +2,13 @@ List all possible sensors links and their usage
 
 ### Anemometer - wind speed
  Direction
+https://shorturl.at/NrBNC
+Features:
+* Compact size, easy to carry, easy to install
+* Long signal transmission distance, strong anti-interference ability
+* Measuring range: 0~32.4m/s
+* Power voltage: 7-24V
+
 ### Barometric - pressure sensors 
 https://www.jaycar.co.nz/duinotech-arduino-compatible-barometric-pressure-sensor/p/XC3702 \
 Features:
