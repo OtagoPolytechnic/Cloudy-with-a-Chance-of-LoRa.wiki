@@ -35,3 +35,6 @@ The DHT22 Sensor will allow us to measure temperature and humidity at a low cost
 ### Gas Sensor
 Likely would be a bit more of a gimmick but could be a cool inclusion.\
 [AliExpress Gas Sensor](https://www.temu.com/ul/kuiper/un9.html?subj=coupon-un&_bg_fs=1&_p_jump_id=895&_x_vst_scene=adg&goods_id=601099541132732&sku_id=17592320047907&adg_ctx=a-af3fc53c~c-b661343c~f-0b568c91&_x_ads_sub_channel=shopping&_p_rfs=1&_x_ns_prz_type=-1&_x_ns_sku_id=17592320047907&_x_ns_gid=601099541132732&mrk_rec=1&_x_ads_channel=google&_x_gmc_account=710697488&_x_login_type=Google&_x_ads_account=3835417315&_x_ads_set=21496496865&_x_ads_id=164729443626&_x_ads_creative_id=706795273419&_x_ns_source=g&_x_ns_gclid=CjwKCAjw2Je1BhAgEiwAp3KY7677FNCy7W0TB30bF7-1DLMAzQkk9hSC8Sc16WK8ICqqBJ2oFF-5ixoC3yEQAvD_BwE&_x_ns_placement=&_x_ns_match_type=&_x_ns_ad_position=&_x_ns_product_id=17592320047907&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=Cj4KCAjwtZK1BhA2Ei4ArhM7NR7aP9pl2vZtGCvBOec7v_UqO62fRLBKtcFyJ55BBrqBHMs1JwCoLjohGgK8Kg&_x_ns_gbraid=0AAAAAo4mICHHSkTcp1reHqiF--ZTpR7ud&_x_ns_targetid=pla-2328044201211&gad_source=1&gclid=CjwKCAjw2Je1BhAgEiwAp3KY7677FNCy7W0TB30bF7-1DLMAzQkk9hSC8Sc16WK8ICqqBJ2oFF-5ixoC3yEQAvD_BwE)
+
+### Field Mill Sensor For arduino Build
+https://www.instructables.com/Adruino-Based-Electrostatic-Field-Mill/
