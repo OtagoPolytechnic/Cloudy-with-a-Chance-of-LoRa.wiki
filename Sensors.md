@@ -2,7 +2,7 @@ List all possible sensors links and their usage
 
 ### Anemometer - wind speed
  Direction
-https://shorturl.at/NrBNC
+https://shorturl.at/NrBNC \
 Features:
 * Compact size, easy to carry, easy to install
 * Long signal transmission distance, strong anti-interference ability
