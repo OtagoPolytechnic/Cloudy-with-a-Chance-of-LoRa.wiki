@@ -54,3 +54,4 @@ When looking into cameras we have a few things to keep in mind. Do we want photo
 Motion activated outdoor camera https://www.jaycar.co.nz/motion-activated-outdoor-camera-720p-with-ir-flash/p/QC8048 \
 Ambient weather camera https://ambientweather.com/wifi-weather-camera-wc-fmwac2k
 
+### Future idea - Noise sensors? Possibly in classrooms.
