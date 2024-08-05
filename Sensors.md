@@ -46,3 +46,6 @@ Likely would be a bit more of a gimmick but could be a cool inclusion.\
 
 ### Field Mill Sensor For arduino Build
 https://www.instructables.com/Adruino-Based-Electrostatic-Field-Mill/
+
+### Webcam
+https://resources.4dsystems.com.au/datasheets/accessories/uCAM-III/
