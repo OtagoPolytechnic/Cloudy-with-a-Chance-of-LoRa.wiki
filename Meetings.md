@@ -19,3 +19,9 @@ Catch Tom up on what he has missed.
 Samantha is setting up the Postgres Database, Kieran/Tom away.\
 Jackson/Ben are investigating sensors/boards to order/use.\
 No official catch up today.
+
+Issues to close off this week: 
+* #1, [#1 Research Sensors](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/issues/1)
+* #6, [ Test existing CO2 Sensors #6 ](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/issues/6)
+* $14 [ Build a database for all the data to go in to. #14 ](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/issues/14)
+* [ Test temperature sensors #9 ](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/issues/9)
