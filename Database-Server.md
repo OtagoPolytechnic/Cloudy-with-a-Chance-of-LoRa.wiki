@@ -1,3 +1,6 @@
+# Overview
+This database server's goal is to host a Postgres database that recieves data from our sensors hosted with LoRa and be able to take this data and build our own API. We chose Postgres as it is already used by the CO2 team and is easy to set up to go with LoRaWAN. 
+
 # Installation
 [Install documentation](https://ubuntu.com/server/docs/install-and-configure-postgresql)
 
