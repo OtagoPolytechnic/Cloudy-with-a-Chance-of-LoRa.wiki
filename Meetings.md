@@ -12,5 +12,10 @@ CO2 sensors are a good place to start on getting sensors working.\
 Possibility for adding additional features in the future e.g. Geonet Earthquake API.\
 
 ## Meeting notes 1/08
-Continue on with playing and tinkering, making sure that the team has an even amount of work to do.
+Continue on with playing and tinkering, making sure that the team has an even amount of work to do.\
 Catch Tom up on what he has missed. 
+
+## Meeting notes 5/08
+Samantha is setting up the Postgres Database, Kieran/Tom away.\
+Jackson/Ben are investigating sensors/boards to order/use.\
+No official catch up today.
