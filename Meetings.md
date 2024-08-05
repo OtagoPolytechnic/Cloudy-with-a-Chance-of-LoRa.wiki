@@ -9,7 +9,7 @@ What kind of gateway do we want?
 ## Meeting notes 29/07
 Keiran talked to Rob about IoT passwords and adding a keypass via the OPs team.\
 CO2 sensors are a good place to start on getting sensors working.\
-Possibility for adding additional features in the future e.g. Geonet Earthquake API.\
+Possibility for adding additional features in the future e.g. Geonet Earthquake API.
 
 ## Meeting notes 1/08
 Continue on with playing and tinkering, making sure that the team has an even amount of work to do.\
