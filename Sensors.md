@@ -47,3 +47,5 @@ Likely would be a bit more of a gimmick but could be a cool inclusion.\
 ### Field Mill Sensor For arduino Build
 https://www.instructables.com/Adruino-Based-Electrostatic-Field-Mill/
 
+### Cameras
+When looking into cameras we have a few things to keep in mind. Do we want photo/timelapse capabilities only or livestream/video? How weather resistant they are is important and so is their POE capabilities as a wifi camera is not ideal for our requirements. 
