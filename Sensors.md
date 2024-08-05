@@ -48,4 +48,9 @@ Likely would be a bit more of a gimmick but could be a cool inclusion.\
 https://www.instructables.com/Adruino-Based-Electrostatic-Field-Mill/
 
 ### Webcam
-https://resources.4dsystems.com.au/datasheets/accessories/uCAM-III/
+https://resources.4dsystems.com.au/datasheets/accessories/uCAM-III/ \
+Features:
+* Small, low power cost
+* 5V DC Supply nominal
+Negatives:
+* Have to weather-proof ourselves
