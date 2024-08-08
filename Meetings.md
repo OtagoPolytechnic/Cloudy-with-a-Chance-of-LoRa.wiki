@@ -25,3 +25,11 @@ Issues to close off this week:
 * [ Test existing CO2 Sensors #6 ](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/issues/6)
 * [ Build a database for all the data to go in to. #14 ](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/issues/14)
 * [ Test temperature sensors #9 ](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/issues/9)
+
+
+## Meeting notes 8/08
+We go up to the roof at 2pm today.\
+Start the API for TTN\
+get a internet facing server for the webhook up\
+Start a frontend?\
+Kieran talked to Unifone about getting cameras.
