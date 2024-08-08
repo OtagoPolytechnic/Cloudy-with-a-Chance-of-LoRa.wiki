@@ -33,3 +33,7 @@ Start the API for TTN\
 get a internet facing server for the webhook up\
 Start a frontend?\
 Kieran talked to Unifone about getting cameras.
+
+End of day achievements:\
+Server for app set up.\
+H&S Review for roof access done.
