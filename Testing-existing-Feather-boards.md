@@ -1,3 +1,4 @@
+Each feather board has been given a label (F#) to identify which sensor on TTN it relates to. This is to reduce switching code constantly.\
 Code for testing is in [this branch](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/tree/sc-test-sensor)
 
 ### F1
@@ -12,7 +13,9 @@ F3 is struggling to maintain a connection. Troubleshooting in #
 
 ### F5
 F5 has a successful upload of temperature data to TTN.
-
 ![image](https://github.com/user-attachments/assets/46dc7b92-e1cb-431b-9ae0-a44cf8286438)
 
 ### F6
+F6 is not creating a connection at all. It is successfully uploading code and that is it.\
+![image](https://github.com/user-attachments/assets/c9d063b4-e0f2-4529-9619-a781ec370e4a)
+![image](https://github.com/user-attachments/assets/f836a212-3ada-4c1a-974a-dc6d3d756180)
