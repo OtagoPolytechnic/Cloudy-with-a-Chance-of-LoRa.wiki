@@ -37,3 +37,10 @@ Kieran talked to Unifone about getting cameras.
 End of day achievements:\
 Server for app set up.\
 H&S Review for roof access done.
+
+## Meeting notes 12/08
+Ben & Tom away.\
+Goals for this week: 
+* Get the list of sensors that work up and start attempting to fix any feathers that don't work.\
+* Start testing the CO2 sensors.
+Hardware request was approved.
