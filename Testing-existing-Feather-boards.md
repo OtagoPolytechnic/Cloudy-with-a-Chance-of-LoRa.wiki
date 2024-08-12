@@ -16,6 +16,8 @@ It started sending data
 
 
 ### F4
+F4 works fine.
+![image](https://github.com/user-attachments/assets/c56b6933-f9c9-4848-bc69-0a7c33351da3)
 
 ### F5
 F5 has a successful upload of temperature data to TTN.
