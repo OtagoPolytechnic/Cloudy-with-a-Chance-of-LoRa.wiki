@@ -5,6 +5,8 @@ Code for testing is in [this branch](https://github.com/OtagoPolytechnic/Cloudy-
 ### F2
 
 ### F3
+F3 is struggling to maintain a connection. Troubleshooting in #
+![image](https://github.com/user-attachments/assets/fa2cb9ea-ffe1-41b7-9a9b-752a8fa372b4)
 
 ### F4
 
