@@ -48,3 +48,7 @@ Hardware request was approved.
 ## Meeting notes 15/08
 CO2 sensor breadboard is up and running thanks to Jackson. We can now start wiring up CO2 sensors and place an order for more Adafruit Feather 32u4s.\
 Tom has a cloud prediction prototype he wants to run.
+
+## Meeting notes 19/08
+Just Jackson and Samantha here.\
+Waiting on header pins to finish off CO2 sensors.
