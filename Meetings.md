@@ -52,3 +52,6 @@ Tom has a cloud prediction prototype he wants to run.
 ## Meeting notes 19/08
 Just Jackson and Samantha here.\
 Waiting on header pins to finish off CO2 sensors.
+Get C02 sensor uploading data to lora for C02 team. \
+Put together a mockup example for our webpage. \
+Investigate different concepts for displaying data e.g Graphs. \
