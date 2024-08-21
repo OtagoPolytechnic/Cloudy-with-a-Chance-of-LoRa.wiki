@@ -7,11 +7,12 @@ There are a lot of different ways we can present our website. Ensuring and good 
 ![image](https://github.com/user-attachments/assets/70999e8b-c7c8-4d4b-be75-018546293d94)
 ![image](https://github.com/user-attachments/assets/1bd1d9ab-1a35-4319-af67-2825b3778a3c)
 
-### Pros: 
+Pros: 
 * Simple and easy to look at layout
 * Simple colour scheme
-* In mobile view information is stacked nicely with important information at top
-### Cons: 
+* In mobile view information is stacked nicely with important information at the top \
+\
+Cons: 
 * 40% of the page is taken up by non-relevant information on web view 
 * Temperature is not made obvious
 
@@ -19,12 +20,13 @@ There are a lot of different ways we can present our website. Ensuring and good 
 https://www.otago.ac.nz/physics/energy-studies/weather-station
 ![image](https://github.com/user-attachments/assets/c957e5b3-bb6c-405e-b85c-2045577e5a95)
 
-### Pros: 
+Pros: 
 * Has Webcam
 * Clear Data presentation
 * Shows update time
-* Simple navigation
-### Cons:
+* Simple navigation \
+\
+Cons:
 * Cluttered layout
 * Poor responsiveness
 * Outdated design
@@ -35,12 +37,13 @@ https://www.otago.ac.nz/physics/energy-studies/weather-station
 ![image](https://github.com/user-attachments/assets/390bb05e-28ce-408b-bd8c-e7736f89ca67)
 ![image](https://github.com/user-attachments/assets/b7eeff15-47d4-49e3-a8a6-44aabe376449)
 
-### Pros: 
+Pros: 
 * Sleek and modern
 * Temperature, location high and lows very obvious
 * Animations
-* Consistent
-### Cons: 
+* Consistent \
+\
+Cons: 
 * Information density
 * Overcrowding
 
