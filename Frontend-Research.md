@@ -56,37 +56,37 @@ https://www.nngroup.com/articles/accessibility-inclusivity-study-guide/
 Choosing the right graph is crucial for effectively communicating weather data. Clear and accurate visualizations help users quickly understand complex information. Properly displayed data ensures that everyone can easily grasp what we aim to share.
 
 ## Line Charts
-### Best For: Temperature, Humidity, Air Pressure, Windspeed
-### Why: Ideal for showing trends over time
+Best For: Temperature, Humidity, Air Pressure, Windspeed \
+Why: Ideal for showing trends over time \
 ![image](https://github.com/user-attachments/assets/fc057f6f-12c5-4f52-9716-930572abdf5b)
 
 ## Bar Chart
-### Best For: Windspeed, Temperature Ranges
-### Why: Great for comparing values at specific times
+Best For: Windspeed, Temperature Ranges \
+Why: Great for comparing values at specific times \
 ![image](https://github.com/user-attachments/assets/19d8549e-3c0c-45b5-b5ec-8fd3293f05bd)
 
 ## Area Chart
-### Best For: Temperature, Humidity
-### Why: Highlights the volume of change over time
+Best For: Temperature, Humidity \
+Why: Highlights the volume of change over time \
 ![image](https://github.com/user-attachments/assets/bc6526ea-bf8f-4848-a0aa-6929b56e73af)
 
 ## Gauge Chart
-### Best For: Current Windspeed, Air Pressure
-### Why: Provides an at-a-glance view of a current value
+Best For: Current Windspeed, Air Pressure \
+Why: Provides an at-a-glance view of a current value \
 ![image](https://github.com/user-attachments/assets/08d88b5e-299a-4cdd-b0d0-5c1b2d30bd83)
 
 ## Wind Rose Chart
-### Best For: Wind Direction Distribution
-### Why: Simple way to show direction frequency
+Best For: Wind Direction Distribution \
+Why: Simple way to show direction frequency \
 ![image](https://github.com/user-attachments/assets/9d97801e-4592-4db3-8f6d-ee33a4dd3eab)
 
 ## Dual-Axis Chart
-### Best For: Comparing two related metrics
-### Why: Useful for visualizing relationships, eg temperature vs humidity
+Best For: Comparing two related metrics \
+Why: Useful for visualizing relationships, eg temperature vs humidity \
 ![image](https://github.com/user-attachments/assets/db16e1f8-3e05-4a7e-8099-687937bf2653)
 
 ## Scatter Plot
-### Best For: Correlations
-### Why: Displays relationships between two variables
+Best For: Correlations \
+Why: Displays relationships between two variables \
 ![image](https://github.com/user-attachments/assets/826b2e71-62b4-4b34-9f7d-cd9cc4b87cd6)
 
