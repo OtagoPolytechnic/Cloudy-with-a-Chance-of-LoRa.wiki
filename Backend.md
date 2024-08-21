@@ -13,4 +13,5 @@ DB_PORT="InputPort"
 ```
 3. For development purposes i am using ngrok to expose my localhost for use in conjunction with the webhook to receive data from ttn.
 
-
+4. I have put together a very basic webhook while we are working with a local postgres server we will need our own webhooks the baseurl is what will change with your internet facing URL which I am getting from ngrok.
+![image](https://github.com/user-attachments/assets/247a76b8-6121-4da8-956a-28a0eb16c82f)
