@@ -55,3 +55,8 @@ Waiting on header pins to finish off CO2 sensors.
 Get C02 sensor uploading data to lora for C02 team. \
 Put together a mockup example for our webpage. \
 Investigate different concepts for displaying data e.g Graphs. \
+
+## Meeting notes 22/08
+Ben has drawn up some wireframes, Jackson reimaged the Pi and Samantha set up SSH keys to remote into it.\
+Tom has fine-tuned his cloud AI model. It is almost done.\
+Keiran is away, Vaughn will (hopefully) bring in header pins so we can finish CO2 sensors. 
