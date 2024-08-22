@@ -30,16 +30,18 @@ The following script runs once an hour with the cronjob, pulling from main.
 #!/bin/bash
 
 # Directory of Git repository
-REPO_DIR="/Cloudy-with-a-Chance-of-LoRa"
+REPO_DIR="Cloudy-with-a-Chance-of-LoRa/"
 
 # Change to the repository directory
+cd ~
 cd "$REPO_DIR" || exit
 
 # Pull the latest changes from the remote repository
 git pull origin main  # Branch name
 
+cd ~
 # Log
-echo "$(date): Ran git pull" >> /Documents/git-pull.log
+echo "$(date): Ran git pull" >> Documents/git-pull.log
 ```
 Change the script to be executable with `chmod +x /Documents/git-pull.sh`
 Run the command `crontab -e` and add the following line:\
