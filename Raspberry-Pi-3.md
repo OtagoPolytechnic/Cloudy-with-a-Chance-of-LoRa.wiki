@@ -25,6 +25,7 @@ Create a SSH key on the pi and add it to authorised keys, then add it to SSH key
 Follow instructions found here: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
 
 ### Script and cron job
+The following script runs once an hour with the cronjob, pulling from main. 
 ```
 #!/bin/bash
 
@@ -40,5 +41,6 @@ git pull origin main  # Branch name
 # Log
 echo "$(date): Ran git pull" >> /Documents/git-pull.log
 ```
+Change the script to be executable with `chmod +x /Documents/git-pull.sh`
 Run the command `crontab -e` and add the following line:\
 `0 * * * * /Documents/git-pull.sh` This will run it once every hour.`
