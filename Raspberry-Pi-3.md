@@ -23,3 +23,22 @@ Create a SSH key on the pi and add it to authorised keys, then add it to SSH key
 `weather@OPweather:~/.ssh $ ssh-add ~/.ssh/github-key`
 
 Follow instructions found here: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
+
+### Script and cron job
+```
+#!/bin/bash
+
+# Directory of Git repository
+REPO_DIR="/Cloudy-with-a-Chance-of-LoRa"
+
+# Change to the repository directory
+cd "$REPO_DIR" || exit
+
+# Pull the latest changes from the remote repository
+git pull origin main  # Branch name
+
+# Log
+echo "$(date): Ran git pull" >> /Documents/git-pull.log
+```
+Run the command `crontab -e` and add the following line:\
+``0 * * * * /Documents/git-pull.sh` This will run it once every hour.
