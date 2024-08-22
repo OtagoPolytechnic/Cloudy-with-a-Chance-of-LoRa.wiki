@@ -72,7 +72,14 @@ https://www.nngroup.com/articles/ten-usability-heuristics/
 
 # Graphs
 
-Choosing the right graph is crucial for effectively communicating weather data. Clear and accurate visualizations help users quickly understand complex information. Properly displayed data ensures that everyone can easily grasp what we aim to share. To ensure this we should try to adhere to some of the principal's of Edward Tufte: \
+Choosing the right graph is crucial for effectively communicating weather data. Clear and accurate visualizations help users quickly understand complex information. Properly displayed data ensures that everyone can easily grasp what we aim to share. To ensure this we should try to adhere to some of the principal's of Edward Tufte: 
+\
+* The representation of numbers, as physically measured on the surface of the graph itself, should be directly proportional to the numerical quantities represented
+* Clear, detailed and thorough labeling should be used to defeat graphical distortion and ambiguity.Write out explanations of the data on the graph itself.  Label important events in the data.
+* Show data variation, not design variation.
+* In time-series displays of money, deflated and standardized units of monetary measurement are nearly always better than nominal units.
+* The number of information carrying (variable) dimensions depicted should not exceed the number of dimensions in the data. Graphics must not quote data out of context. 
+\
 https://thedoublethink.com/tuftes-principles-for-visualizing-quantitative-information/
 
 ## Line Charts
