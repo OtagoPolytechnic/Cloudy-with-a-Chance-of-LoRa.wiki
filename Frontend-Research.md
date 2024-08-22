@@ -53,7 +53,8 @@ https://www.nngroup.com/articles/accessibility-inclusivity-study-guide/
 
 # Graphs
 
-Choosing the right graph is crucial for effectively communicating weather data. Clear and accurate visualizations help users quickly understand complex information. Properly displayed data ensures that everyone can easily grasp what we aim to share.
+Choosing the right graph is crucial for effectively communicating weather data. Clear and accurate visualizations help users quickly understand complex information. Properly displayed data ensures that everyone can easily grasp what we aim to share. To ensure this we should try to adhere to some of the principal's of Edward Tufte: \
+https://thedoublethink.com/tuftes-principles-for-visualizing-quantitative-information/
 
 ## Line Charts
 Best For: Temperature, Humidity, Air Pressure, Windspeed \
