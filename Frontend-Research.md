@@ -51,6 +51,12 @@ Cons:
 Accessibility is about making sure our weather station website is easy for everyone to use, no matter their abilities. We're dedicated to designing a site that’s clear, easy to navigate, and fully inclusive. By focusing on accessibility, we ensure that everyone, including those with disabilities, can easily access and understand the weather information they need. This approach not only makes our site better for all users but also reflects our commitment to serving the entire community effectively.
 https://www.nngroup.com/articles/accessibility-inclusivity-study-guide/
 
+# Sketch ideas for frontend
+![image](https://github.com/user-attachments/assets/93eeb37a-6c6b-43df-92ef-eef1c7d30eed)
+![image](https://github.com/user-attachments/assets/d5f635a2-63d3-4a96-bb60-60a560b894dd)
+
+
+
 # Graphs
 
 Choosing the right graph is crucial for effectively communicating weather data. Clear and accurate visualizations help users quickly understand complex information. Properly displayed data ensures that everyone can easily grasp what we aim to share. To ensure this we should try to adhere to some of the principal's of Edward Tufte: \
