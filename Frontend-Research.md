@@ -55,6 +55,19 @@ https://www.nngroup.com/articles/accessibility-inclusivity-study-guide/
 ![image](https://github.com/user-attachments/assets/93eeb37a-6c6b-43df-92ef-eef1c7d30eed)
 ![image](https://github.com/user-attachments/assets/d5f635a2-63d3-4a96-bb60-60a560b894dd)
 
+# User Experience
+We should strive to ensure we provide an overall good user experience for people using our site. A good way to keep a check on this is to following Nielsen's 10 Heuristics consistently: \
+* Visibility of system status
+* Match between system and the real world
+* User control and freedom
+* Error prevention
+* Recognition rather than recall
+* Flexibility and efficiency of use
+* Aesthetic and minimalist design
+* Help users recognise, diagnose, and recover from errors
+* Help and documentation 
+\
+https://www.nngroup.com/articles/ten-usability-heuristics/
 
 
 # Graphs
