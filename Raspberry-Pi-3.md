@@ -13,4 +13,13 @@ This means we can set it up remotely and it shouldn't try to lease an ip via DHC
 
 SSH via `ssh -i <sshkey> weather@10.118.0.39`
 
-## 
+## Set up - GitHub connections
+`sudo apt update`\
+`sudo apt install git`\
+![image](https://github.com/user-attachments/assets/0a527330-a64d-4a24-9b68-2c41f21b4a18)
+
+Create a SSH key on the pi and add it to authorised keys, then add it to SSH keys on Github.\
+`ssh-keygen -t rsa -f github-key -C "email@email.com"\
+`weather@OPweather:~/.ssh $ ssh-add ~/.ssh/github-key`
+
+Follow instructions found here: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
