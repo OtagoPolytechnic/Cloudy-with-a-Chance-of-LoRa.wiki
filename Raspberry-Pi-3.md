@@ -41,4 +41,4 @@ git pull origin main  # Branch name
 echo "$(date): Ran git pull" >> /Documents/git-pull.log
 ```
 Run the command `crontab -e` and add the following line:\
-``0 * * * * /Documents/git-pull.sh` This will run it once every hour.
+`0 * * * * /Documents/git-pull.sh` This will run it once every hour.`
