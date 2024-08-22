@@ -5,7 +5,7 @@ We decided to set up a Raspberry Pi (3) to be our gateway between our weather st
 We re-imaged the Pi and set up ssh keys with `ssh-keygen -f raspberry<name>`
 
 From there we added them to the pi with scp and could ssh in.\
-![image](https://github.com/user-attachments/assets/5302da9a-bc26-44b5-95c4-f96833221182)
+![image](https://github.com/user-attachments/assets/5302da9a-bc26-44b5-95c4-f96833221182)\
 We set a static ip by editing the `/etc/network/interfaces` file with: \
-![image](https://github.com/user-attachments/assets/e4fa508c-e69f-4bab-b150-df161d1424a0)
+![image](https://github.com/user-attachments/assets/e4fa508c-e69f-4bab-b150-df161d1424a0)\
 This means we can set it up remotely and it shouldn't try to lease an ip via DHCP. 
