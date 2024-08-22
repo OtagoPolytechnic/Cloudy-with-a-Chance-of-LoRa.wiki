@@ -48,6 +48,7 @@ Cons:
 * Overcrowding
 
 ## Weatherwatch
+https://www.weatherwatch.co.nz/forecasts/Dunedin
 ![image](https://github.com/user-attachments/assets/92e93ae4-c65e-46bb-9e99-da2e96775c80)
 ![image](https://github.com/user-attachments/assets/68f58e1e-7e7f-487e-9ed5-2dfeb7d87eb1)
 ![image](https://github.com/user-attachments/assets/c228acbd-a545-4785-9204-a85456c71302)
