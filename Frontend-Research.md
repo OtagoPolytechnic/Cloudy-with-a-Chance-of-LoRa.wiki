@@ -47,6 +47,22 @@ Cons:
 * Information density
 * Overcrowding
 
+## Weatherwatch
+![image](https://github.com/user-attachments/assets/92e93ae4-c65e-46bb-9e99-da2e96775c80)
+![image](https://github.com/user-attachments/assets/68f58e1e-7e7f-487e-9ed5-2dfeb7d87eb1)
+![image](https://github.com/user-attachments/assets/c228acbd-a545-4785-9204-a85456c71302)
+
+
+Pros:
+* Simple and easy to read
+* Makes use of widgets
+* Carousel prevents overloading of information on screen \
+\
+Cons:
+* Poor responsiveness
+* Ambiguous icons
+
+
 # Accessibility
 Accessibility is about making sure our weather station website is easy for everyone to use, no matter their abilities. We're dedicated to designing a site that’s clear, easy to navigate, and fully inclusive. By focusing on accessibility, we ensure that everyone, including those with disabilities, can easily access and understand the weather information they need. This approach not only makes our site better for all users but also reflects our commitment to serving the entire community effectively.
 https://www.nngroup.com/articles/accessibility-inclusivity-study-guide/
