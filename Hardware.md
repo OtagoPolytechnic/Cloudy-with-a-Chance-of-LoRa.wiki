@@ -59,3 +59,6 @@ After this, the device should register in TTN.\
 ![H59eec206d363409686c79df88ff8dcb3V](https://github.com/user-attachments/assets/130a25fe-c690-4df0-b542-6d2148d44fc4)
 
 In the arduino library under MCCI_LoRaWAN_LMIC_library/project_config/lmic_project_config.h add the line `#define hal_init LMICHAL_init` to the end of the file
+
+## C02 Sensor Diagram
+![c02](https://github.com/user-attachments/assets/1253e72f-0153-4c56-baf4-72942d7fea2b)
