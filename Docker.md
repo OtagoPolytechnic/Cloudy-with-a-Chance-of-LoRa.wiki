@@ -1,3 +1,4 @@
+Ensure docker is installed on the system you are using. [Docker website is here.](https://www.docker.com/)
 In the Backend folder create a Dockerfile and add the following:
 ```
 # Use an official base image
