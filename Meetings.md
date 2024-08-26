@@ -62,4 +62,7 @@ Tom has fine-tuned his cloud AI model. It is almost done.\
 Keiran is away, Vaughn will (hopefully) bring in header pins so we can finish CO2 sensors. 
 
 ## Meeting notes 26/08
-Taking a look at the C++ code for CO2 sensors to work out why they aren't transmitting data.
+Taking a look at the C++ code for CO2 sensors to work out why they aren't transmitting data.\
+Vaughn has had a look at Ben's wireframe sketches. Agreed discussion with Tom who wants to visualise data would be beneficial, will follow up on Thursday.\
+Keiran is talking to Rob again about going up on the roof to sus out how we are securing the weather station sensors.\
+Having a user-friendly interface with the option to open widgets/models/new pages with moee in-depth information. 
