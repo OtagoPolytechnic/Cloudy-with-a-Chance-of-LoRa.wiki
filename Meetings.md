@@ -60,3 +60,6 @@ Investigate different concepts for displaying data e.g Graphs. \
 Ben has drawn up some wireframes, Jackson reimaged the Pi and Samantha set up SSH keys to remote into it.\
 Tom has fine-tuned his cloud AI model. It is almost done.\
 Keiran is away, Vaughn will (hopefully) bring in header pins so we can finish CO2 sensors. 
+
+## Meeting notes 26/08
+Taking a look at the C++ code for CO2 sensors to work out why they aren't transmitting data.
