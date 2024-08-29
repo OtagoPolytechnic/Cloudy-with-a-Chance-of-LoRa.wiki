@@ -14,14 +14,52 @@ Change firewall settings to allow HTTP and HTTPS\
 ## Set up React app
 Install NPM and nodeJS.\
 `sudo apt install nodejs npm`\
-Verify with `node -v npm -v`
+Verify with `node -v npm -v`\
 ![image](https://github.com/user-attachments/assets/7975b126-75b2-4beb-964a-240536c7d189)
 
 Create a configuration file for the app.\
-`sudo vim/etc/apache2/sites-available/lora-app.conf`
+`sudo vim/etc/apache2/sites-available/default`
 
-`sudo ln -s /etc/nginx/sites-available/weather.op-bit.nz /etc/nginx/sites-enabled/`
+`sudo ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/`
 
+To run the build run the commands in frontend to build a live server:\
+`npm install -g serve`\
+`serve -s build`\
 ![image](https://github.com/user-attachments/assets/418e878c-f6d5-45bc-9f58-8ec1c8d51dba)
+```
+server {
+        listen 80 default_server;
+        listen [::]:80 default_server;
 
+        server_name weather.op-bit.nz;
+
+        root /home/IOTWeather/Cloudy-with-a-Chance-of-LoRa/; # Path to the build directory
+        index index.html index.htm index.nginx-debian.html;
+
+        #Frontend
+        location / {
+                proxy_pass http://10.6.0.10:44793;
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-Forwarded-Proto $scheme;
+        }
+server {
+        listen 80 default_server;
+        listen [::]:80 default_server;
+
+        server_name weather.op-bit.nz;
+
+        root /home/IOTWeather/Cloudy-with-a-Chance-of-LoRa/; # Path to the build directory
+        index index.html index.htm index.nginx-debian.html;
+
+        #Frontend
+        location / {
+                proxy_pass http://10.6.0.10:{local port};
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header X-Forwarded-Proto $scheme;
+        }
+```
 ## Set up SSL certificates
