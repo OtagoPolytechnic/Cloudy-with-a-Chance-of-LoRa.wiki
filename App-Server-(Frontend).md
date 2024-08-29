@@ -1,15 +1,15 @@
 weather.op-bit.nz
 
-## Install Apache webserver
+## Install Nginx webserver
 `sudo apt update`\
-`sudo apt install apache2`\
-`sudo systemctl start apache2`\
-`sudo systemctl enable apache2`\
-![image](https://github.com/user-attachments/assets/9b6d5d43-d302-4c61-856b-cf56c4e4bf51)
+`sudo apt install nginx`\
+`sudo systemctl start nginx`\
+`sudo systemctl enable nginx`\
+![image](https://github.com/user-attachments/assets/92053983-73e8-4621-8bda-167054a73492)
 
 Change firewall settings to allow HTTP and HTTPS\
-`sudo ufw allow 'Apache Full'`\
-![image](https://github.com/user-attachments/assets/9b77fd2d-bcd1-4994-af4e-7fa7f30547c6)
+`sudo ufw allow 'Nginx Full'`\
+![image](https://github.com/user-attachments/assets/be356104-eee8-42e5-b5f8-046f86925780)
 
 ## Set up React app
 Install NPM and nodeJS.\
@@ -20,5 +20,5 @@ Verify with `node -v npm -v`
 Create a configuration file for the app.\
 `sudo vim/etc/apache2/sites-available/lora-app.conf`
 
-
+`sudo ln -s /etc/nginx/sites-available/weather.op-bit.nz /etc/nginx/sites-enabled/`
 ## Set up SSL certificates
