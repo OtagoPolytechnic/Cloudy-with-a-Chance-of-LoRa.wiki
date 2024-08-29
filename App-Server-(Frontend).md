@@ -23,13 +23,6 @@ Verify with `node -v npm -v`\
 
 Create a configuration file for the app.\
 `sudo vim/etc/apache2/sites-available/default`
-
-`sudo ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/`
-
-To run the build run the commands in frontend to build a live server:\
-`npm install -g serve`\
-`serve -s build -l 42335`\
-![image](https://github.com/user-attachments/assets/418e878c-f6d5-45bc-9f58-8ec1c8d51dba)
 ```
 server {
         listen 80 default_server;
@@ -66,7 +59,14 @@ server {
                 proxy_set_header X-Forwarded-Proto $scheme;
         }
 ```
+Activate the conf file:\
+`sudo ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/`
 
-Make sure permissions are set up so www-data has read access to the folders in home/IOTWeather/Cloudy-with-a-Chance-of-LoRa/.
+To run the build run the commands in frontend to build a live server:\
+Change into frontend and run `npm run build`\
+Optional: make sure server is installed with: `npm install -g serve`\
+`serve -s build -l 42335`\
+![image](https://github.com/user-attachments/assets/418e878c-f6d5-45bc-9f58-8ec1c8d51dba)
+
 
 ## Set up SSL certificates
