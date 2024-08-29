@@ -10,3 +10,10 @@ weather.op-bit.nz
 Change firewall settings to allow HTTP and HTTPS\
 `sudo ufw allow 'Apache Full'`\
 ![image](https://github.com/user-attachments/assets/9b77fd2d-bcd1-4994-af4e-7fa7f30547c6)
+
+## Set up React app
+Install NPM and nodeJS.\
+`sudo apt install nodejs npm`\
+Verify with `node -v npm -v`\
+
+## Set up SSL certificates
