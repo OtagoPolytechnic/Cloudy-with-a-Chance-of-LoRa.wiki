@@ -15,5 +15,6 @@ Change firewall settings to allow HTTP and HTTPS\
 Install NPM and nodeJS.\
 `sudo apt install nodejs npm`\
 Verify with `node -v npm -v`
+![image](https://github.com/user-attachments/assets/7975b126-75b2-4beb-964a-240536c7d189)
 
 ## Set up SSL certificates
