@@ -70,3 +70,8 @@ Optional: make sure server is installed with: `npm install -g serve`\
 
 
 ## Set up SSL certificates
+
+
+### Resources
+https://create-react-app.dev/docs/deployment/
+
