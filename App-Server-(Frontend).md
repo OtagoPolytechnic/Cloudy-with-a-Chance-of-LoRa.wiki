@@ -21,4 +21,7 @@ Create a configuration file for the app.\
 `sudo vim/etc/apache2/sites-available/lora-app.conf`
 
 `sudo ln -s /etc/nginx/sites-available/weather.op-bit.nz /etc/nginx/sites-enabled/`
+
+![image](https://github.com/user-attachments/assets/418e878c-f6d5-45bc-9f58-8ec1c8d51dba)
+
 ## Set up SSL certificates
