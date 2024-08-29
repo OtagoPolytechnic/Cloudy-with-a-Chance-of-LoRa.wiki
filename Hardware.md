@@ -21,6 +21,10 @@ Select the following:\
 Add a JoinEUI that is unique.\
 After that you can test the code!
 
+### For ABP devices
+once the device is registered, go to Settings, then scroll down to Network Layer and Expand. Scroll down to Advanced MAC Settings and check "Resets Frame Counters"
+![image](https://github.com/user-attachments/assets/a0b981a7-dacf-468d-82eb-e64a04a3cdbe)
+
 ## Arduino IDE:
 Upload the Adafruit Board via this link: https://learn.adafruit.com/adafruit-feather-32u4-bluefruit-le/setup \
 Under libraries in your IDE select Arduino AVR boards and install.\
