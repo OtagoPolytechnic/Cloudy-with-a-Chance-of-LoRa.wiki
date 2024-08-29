@@ -13,7 +13,11 @@ Change firewall settings to allow HTTP and HTTPS\
 
 ## Set up React app
 Install NPM and nodeJS.\
-`sudo apt install nodejs npm`\
+`curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash`\
+Activate nvm with:\
+`source ~/.bashrc`\
+Install node and npm:\
+`nvm install 20.13.1`\
 Verify with `node -v npm -v`\
 ![image](https://github.com/user-attachments/assets/7975b126-75b2-4beb-964a-240536c7d189)
 
@@ -24,7 +28,7 @@ Create a configuration file for the app.\
 
 To run the build run the commands in frontend to build a live server:\
 `npm install -g serve`\
-`serve -s build`\
+`serve -s build -l 42335`\
 ![image](https://github.com/user-attachments/assets/418e878c-f6d5-45bc-9f58-8ec1c8d51dba)
 ```
 server {
@@ -62,4 +66,7 @@ server {
                 proxy_set_header X-Forwarded-Proto $scheme;
         }
 ```
+
+Make sure permissions are set up so www-data has read access to the folders in home/IOTWeather/Cloudy-with-a-Chance-of-LoRa/.
+
 ## Set up SSL certificates
