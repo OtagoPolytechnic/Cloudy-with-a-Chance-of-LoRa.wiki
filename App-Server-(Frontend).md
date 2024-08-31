@@ -70,7 +70,12 @@ Optional: make sure server is installed with: `npm install -g serve`\
 
 
 ## Set up SSL certificates
-
+```
+sudo apt update
+sudo apt install certbot python3-certbot-nginx
+sudo certbot --nginx
+```
+Follow the prompts 
 
 ### Resources
 https://create-react-app.dev/docs/deployment/
