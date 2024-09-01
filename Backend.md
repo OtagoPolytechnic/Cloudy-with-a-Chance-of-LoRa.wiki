@@ -45,3 +45,5 @@ Our current method of receiving data is setup for use with our Temperature and H
 1. Is from the req.body we can get humidity, device and temperature
 2. We then validate the data and if it fails we will return and invalid data msg.
 3. Then we will query the data into the database.
+
+We will need to setup a datacleanup after a set time.
