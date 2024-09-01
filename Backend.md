@@ -15,3 +15,33 @@ DB_PORT="InputPort"
 
 4. I have put together a very basic webhook while we are working with a local postgres server we will need our own webhooks the baseurl is what will change with your internet facing URL which I am getting from ngrok.
 ![image](https://github.com/user-attachments/assets/247a76b8-6121-4da8-956a-28a0eb16c82f)
+
+
+```
+app.post('/receive-data', async (req, res) => {
+    try {
+      const device_id = req.body.end_device_ids.device_id;
+      const humidity = req.body.uplink_message.decoded_payload.humidity;
+      const temperature = req.body.uplink_message.decoded_payload.temperature;
+
+      if (!device_id || typeof temperature !== 'number' || typeof humidity !== 'number') {
+        return res.status(400).send('Invalid data');
+      }
+  
+      await pool.query(
+        'INSERT INTO sensor_data (device_id, temperature, humidity) VALUES ($1, $2, $3)',
+        [device_id, temperature, humidity]
+      );
+  
+      res.status(200).send('Data received');
+    } catch (err) {
+      console.error(err);
+      res.status(500).send('Server Error');
+    }
+  });
+```
+Our current method of receiving data is setup for use with our Temperature and Humidity Sensors
+
+1. Is from the req.body we can get humidity, device and temperature
+2. We then validate the data and if it fails we will return and invalid data msg.
+3. Then we will query the data into the database.
