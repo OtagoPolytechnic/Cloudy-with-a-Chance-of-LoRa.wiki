@@ -77,6 +77,8 @@ sudo certbot --nginx
 ```
 Follow the prompts 
 
+![image](https://github.com/user-attachments/assets/7e481e7b-cded-41fe-8ca0-aaef507218cd)
+
 ### Resources
 https://create-react-app.dev/docs/deployment/
 
