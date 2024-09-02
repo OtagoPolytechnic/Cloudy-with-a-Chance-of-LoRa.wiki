@@ -46,4 +46,7 @@ Our current method of receiving data is setup for use with our Temperature and H
 2. We then validate the data and if it fails we will return and invalid data msg.
 3. Then we will query the data into the database.
 
-We will need to setup a datacleanup after a set time.
+We will need to setup a datacleanup after a set time (Discussed likely data wont be a large amount so wont be an issue for a while But we are discussing ways so prune and maybe keep some historic data).
+
+Webhook:
+The webhook takes in all the data from the weather station so the recieve_data block will need to be updated to check what data is given so it can decide where its sending the data.
