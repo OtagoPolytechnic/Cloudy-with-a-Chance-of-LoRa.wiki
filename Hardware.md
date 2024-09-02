@@ -69,6 +69,6 @@ In the arduino library under MCCI_LoRaWAN_LMIC_library/project_config/lmic_proje
 
 # XC3702 Barometric Pressure Sensor
 Manual found [here](https://www.electusdistribution.co.nz/dbdocument/631671/xc3702_manual_13294.pdf)\
-Library found [here](https://github.com/adafruit/Adafruit-BMP085-Library)\
+Library found [here](https://www.arduino.cc/reference/en/libraries/spl06-007/)\
 ![image](https://github.com/user-attachments/assets/c990593b-9e0a-47b2-b5e5-ef08e4122ff4)
 
