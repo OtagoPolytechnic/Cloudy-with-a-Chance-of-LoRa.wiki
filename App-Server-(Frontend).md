@@ -22,7 +22,7 @@ Verify with `node -v npm -v`\
 ![image](https://github.com/user-attachments/assets/7975b126-75b2-4beb-964a-240536c7d189)
 
 Create a configuration file for the app.\
-`sudo vim/etc/apache2/sites-available/default`
+`sudo vim /etc/nginx/sites-available/default`
 ```
 server {
         listen 80 default_server;
