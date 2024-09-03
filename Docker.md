@@ -93,6 +93,14 @@ networks:
   app-network:
     driver: bridge
 ```
+Install prerequesites.\
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`\
+`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`\
+Update package index again `sudo apt update`\
+Install docker `sudo apt install docker-ce`\
+![image](https://github.com/user-attachments/assets/97627d33-98a3-40da-b6b9-51b21dcb2ac3)
+
+
 Manual image run frontend command.\
 `docker run -d --name frondend-container --network my-network -p 42335:80 <image name>`
 
