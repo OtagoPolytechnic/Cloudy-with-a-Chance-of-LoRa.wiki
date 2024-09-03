@@ -1,41 +1,61 @@
 Ensure docker is installed on the system you are using. [Docker website is here.](https://www.docker.com/)
-In the Backend folder create a Dockerfile and add the following:
+## Backend
 ```
-# Use an official base image
-FROM ubuntu:latest
+# backend/Dockerfile
+# Use an official Node.js runtime as a parent image
+FROM node:20.13.1
 
-# Set environment variables
-ENV DEBIAN_FRONTEND=noninteractive
+# Working directory in the container
+WORKDIR /Cloudy-with-a-Chance-of-LoRa/backend
 
-# Install required tools
-RUN apt-get update && \
-    apt-get install -y \
-    git \
-    nodejs \
-    npm && \
-    apt-get clean && \
-    rm -rf /var/lib/apt/lists/*
+# Copy the package.json and package-lock.json files
+COPY backend/package*.json ./
 
-# Set the working directory
-WORKDIR /app
+# Install dependencies
+RUN curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
+RUN source ~/.bashrc
+RUN nvm install 20.13.1
 
-# Clone the repository if it does not already exist
-RUN git clone https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa.git . || echo "Repository already cloned"
+# Copy the rest of the application code
+COPY backend/ .
 
-# Install NPM dependencies
-RUN npm install || echo "Failed to install NPM dependencies"
+# Run the application
+CMD ["npm", "run", "start"]
 
-# Expose port (if your application runs on a specific port)
-EXPOSE 3000
-
-# Command to run when the container starts
-CMD ["bash"]
 ```
-`docker build -t cloudy-with-a-chance-of-lora:latest .`
+`docker build -t cloudy-with-a-chance-of-lora -f backend/Dockerfile .`
 
 ![image](https://github.com/user-attachments/assets/9cff1e68-fc25-4daa-b359-8ce40c85dc0a)
 
-`
+## Frontend
+```
+# frontend/Dockerfile
+# Use an official Node.js runtime as a parent image
+FROM node:20.13.1
+
+# Set the working directory in the container
+WORKDIR /Cloudy-with-a-Chance-of-LoRa/backend
+
+# Copy the package.json and package-lock.json files
+COPY frontend/package*.json ./
+
+# Install dependencies
+RUN curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
+RUN source ~/.bashrc
+RUN nvm install 20.13.1
+
+# Copy the rest of the application code
+COPY frontend/ .
+
+# Build the frontend application
+RUN npm run build
+
+# Install a lightweight HTTP server to serve the build
+RUN npm install -g serve
+
+# Serve the build directory
+CMD ["serve", "-s", "build", "-l", "42335"]
+```
 
 
 
