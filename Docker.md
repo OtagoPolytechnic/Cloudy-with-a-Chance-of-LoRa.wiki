@@ -57,6 +57,9 @@ RUN npm install -g serve
 CMD ["serve", "-s", "build", "-l", "42335"]
 ```
 
+Manual image run frontend command.\
+`docker run -d --name frondend-container --network my-network -p 42335:80 <image name>`
+
 
 
 
