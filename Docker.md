@@ -9,19 +9,23 @@ FROM node:20.13.1
 WORKDIR /Cloudy-with-a-Chance-of-LoRa/backend
 
 # Copy the package.json and package-lock.json files
-COPY backend/package*.json ./
+COPY /package*.json ./
 
-# Install dependencies
-RUN curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
-RUN source ~/.bashrc
-RUN nvm install 20.13.1
+# Install NVM and Node.js
+RUN curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash && \
+    export NVM_DIR="$HOME/.nvm" && \
+    [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" && \
+    nvm install 20.13.1 && \
+    nvm use 20.13.1 && \
+    nvm alias default 20.13.1
 
 # Copy the rest of the application code
-COPY backend/ .
+COPY . .
+
+EXPOSE 3000
 
 # Run the application
 CMD ["npm", "run", "start"]
-
 ```
 `docker build -t cloudy-with-a-chance-of-lora -f backend/Dockerfile .`
 
@@ -34,18 +38,21 @@ CMD ["npm", "run", "start"]
 FROM node:20.13.1
 
 # Set the working directory in the container
-WORKDIR /Cloudy-with-a-Chance-of-LoRa/backend
+WORKDIR /Cloudy-with-a-Chance-of-LoRa/frontend
 
 # Copy the package.json and package-lock.json files
-COPY frontend/package*.json ./
+COPY /package*.json ./
 
-# Install dependencies
-RUN curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
-RUN source ~/.bashrc
-RUN nvm install 20.13.1
+# Install NVM and Node.js
+RUN curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash && \
+    export NVM_DIR="$HOME/.nvm" && \
+    [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" && \
+    nvm install 20.13.1 && \
+    nvm use 20.13.1 && \
+    nvm alias default 20.13.1
 
 # Copy the rest of the application code
-COPY frontend/ .
+COPY . .
 
 # Build the frontend application
 RUN npm run build
@@ -53,10 +60,39 @@ RUN npm run build
 # Install a lightweight HTTP server to serve the build
 RUN npm install -g serve
 
+EXPOSE 80
+EXPOSE 443
+
 # Serve the build directory
 CMD ["serve", "-s", "build", "-l", "42335"]
 ```
+## Docker Compose
+```
+version: '3.8'
 
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "3000:3000"
+    networks:
+      - app-network
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "42335:42335"
+    depends_on:
+      - backend
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
+```
 Manual image run frontend command.\
 `docker run -d --name frondend-container --network my-network -p 42335:80 <image name>`
 
