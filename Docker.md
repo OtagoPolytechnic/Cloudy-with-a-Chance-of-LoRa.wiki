@@ -74,6 +74,7 @@ services:
   backend:
     build:
       context: ./backend
+    restart: always
     ports:
       - "3000:3000"
     networks:
@@ -82,6 +83,7 @@ services:
   frontend:
     build:
       context: ./frontend
+    restart: always
     ports:
       - "42335:42335"
     depends_on:
