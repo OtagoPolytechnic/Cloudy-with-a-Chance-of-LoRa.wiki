@@ -25,8 +25,6 @@ Create a configuration file for the app.\
 `sudo vim /etc/nginx/sites-available/default`
 ```
 server {
-        listen 80 default_server;
-        listen [::]:80 default_server;
 
         server_name weather.op-bit.nz;
 
@@ -35,29 +33,34 @@ server {
 
         #Frontend
         location / {
-                proxy_pass http://10.6.0.10:44793;
+                proxy_pass http://10.6.0.10:42335;
                 proxy_set_header Host $host;
                 proxy_set_header X-Real-IP $remote_addr;
                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
                 proxy_set_header X-Forwarded-Proto $scheme;
         }
+
+    listen [::]:443 ssl ipv6only=on; # managed by Certbot
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/weather.op-bit.nz/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/weather.op-bit.nz/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
 server {
+    if ($host = weather.op-bit.nz) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
         listen 80 default_server;
         listen [::]:80 default_server;
 
         server_name weather.op-bit.nz;
-
-        root /home/IOTWeather/Cloudy-with-a-Chance-of-LoRa/; # Path to the build directory
-        index index.html index.htm index.nginx-debian.html;
-
-        #Frontend
-        location / {
-                proxy_pass http://10.6.0.10:{local port};
-                proxy_set_header Host $host;
-                proxy_set_header X-Real-IP $remote_addr;
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-                proxy_set_header X-Forwarded-Proto $scheme;
-        }
+    return 404; # managed by Certbot
+}
 ```
 Activate the conf file:\
 `sudo ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/`
