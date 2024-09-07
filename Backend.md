@@ -8,6 +8,46 @@ I figure if we or a future team decides to put forward ideas that might require 
 firebase and an id being linked to the account. Such as for the idea we had for store management data like widget designs and layout settings
 if we don't expand past that we could also use cookies to store layout data without a user management function.
 
+## NextJS
+This change to nextjs will require some lateral thinking to allow for the adaptation of the express code to work with nextjs as well as some 
+research into how the integration of this into the workflow will be done as we have almost exclusively used express in the past to build our backends.
+The same concept will apply with the express app where we will utilize a post request for receiving data and sending it off we will even be utilising a function per data type that will allow us to send all the different payloads if received to the right tables in the database allowing for us to split up all the data and normalize it with avgs from a set time frame that will then be returned to the frontend allowing us to utilize. This is because the webhook is passing all payloads through and not specificones so i will have to develop around this idea it will look something like the following
+
+```js
+
+// From my research the way we deal with the request functions will be adapted and different to work with next this is currently an example of Express
+app.post('/receive-data', async (req, res) => {
+    try {
+      //All of this data except deviceid will be considered optional as they will not always be appearing in the payload
+      const device_id = req.body.end_device_ids.device_id;
+      const humidity? = req.body.uplink_message.decoded_payload.humidity;
+      const temperature? = req.body.uplink_message.decoded_payload.temperature;
+
+      // this will be the logic we will follow for all of the data types allowing for the most optimal solution we have come up with
+      if(temp){
+          postTemp(device_id, temperature)
+      }
+      if(humidity){
+         posthum(device_id, humidity)
+     }
+  
+      res.status(200).send('Data received');
+    } catch (err) {
+      console.error(err);
+      res.status(500).send('Server Error');
+    }
+  });
+
+    //All of the external functions will resemble something like this and be imported into /receivedata
+    posttemp(device_id, temperature){
+      await pool.query(
+        'INSERT INTO sensor_data (device_id, temperature) VALUES ($1, $2)',
+        [device_id, temperature]
+      );
+    }
+
+```
+
 I am using a local postgres server currently we can change this in the future if we want to.
 
 1. `npm i`
