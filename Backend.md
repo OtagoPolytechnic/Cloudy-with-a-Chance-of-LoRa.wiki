@@ -15,7 +15,8 @@ The same concept will apply with the express app where we will utilize a post re
 
 ```js
 // This is essentially psuedocode
-// From my research the way we deal with the request functions will be adapted and different to work with next this is currently an example of Express
+// From my research the way we deal with the request functions will be adapted and different 
+// to work with next this is currently an example of Express
 app.post('/receive-data', async (req, res) => {
     try {
       //All of this data except deviceid will be considered optional as they will not always be appearing in the payload
