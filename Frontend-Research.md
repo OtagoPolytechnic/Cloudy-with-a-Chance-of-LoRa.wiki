@@ -134,3 +134,10 @@ Best For: Correlations \
 Why: Displays relationships between two variables \
 ![image](https://github.com/user-attachments/assets/826b2e71-62b4-4b34-9f7d-cd9cc4b87cd6)
 
+
+## Technology Stack
+We have decided to swap to NEXTJS to facilitate control of the back and front end on one server considerations and research made.
+Nextjs is built off of react which will allow us to keep this highly usable for our developers while still being able to use react for frontend development.
+
+
+
