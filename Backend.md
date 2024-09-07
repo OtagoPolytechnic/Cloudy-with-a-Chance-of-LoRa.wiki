@@ -48,6 +48,8 @@ app.post('/receive-data', async (req, res) => {
 
 ```
 
+
+## Express Logic some of this will be outdated and updated when we implement nextjs
 I am using a local postgres server currently we can change this in the future if we want to.
 
 1. `npm i`
