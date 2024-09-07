@@ -58,3 +58,6 @@ We will need to setup a datacleanup after a set time (Discussed likely data wont
 
 Webhook:
 The webhook takes in all the data from the weather station so the recieve_data block will need to be updated to check what data is given so it can decide where its sending the data.
+
+AI:
+The approach we are looking at taking with the forecasting will be the main backend will send a post request too the cloud model backend which is listening to give it an image and then we can listen for its response and then store that data in the database in a forecast table and then it will be able to get it like normal for displaying in the frontend whenever we want
