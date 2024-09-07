@@ -14,7 +14,7 @@ research into how the integration of this into the workflow will be done as we h
 The same concept will apply with the express app where we will utilize a post request for receiving data and sending it off we will even be utilising a function per data type that will allow us to send all the different payloads if received to the right tables in the database allowing for us to split up all the data and normalize it with avgs from a set time frame that will then be returned to the frontend allowing us to utilize. This is because the webhook is passing all payloads through and not specificones so i will have to develop around this idea it will look something like the following
 
 ```js
-
+// This is essentially psuedocode
 // From my research the way we deal with the request functions will be adapted and different to work with next this is currently an example of Express
 app.post('/receive-data', async (req, res) => {
     try {
