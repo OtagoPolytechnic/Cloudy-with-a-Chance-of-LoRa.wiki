@@ -1,5 +1,13 @@
 # Backend: Development Setup
 
+# We are looking at reworking this into nextjs so we can deploy our site and backend together.
+We have decided that this would be a good approach to minimize on overhead from a serverside basis,
+we have looked into it and decided that since we aren't using anything that will require stringent security concerns
+such as a built-in user management system this would be a serviceable approach.
+I figure if we or a future team decides to put forward ideas that might require an account this could be solved with
+firebase and an id being linked to the account. Such as for the idea we had for store management data like widget designs and layout settings
+if we don't expand past that we could also use cookies to store layout data without a user management function.
+
 I am using a local postgres server currently we can change this in the future if we want to.
 
 1. `npm i`
