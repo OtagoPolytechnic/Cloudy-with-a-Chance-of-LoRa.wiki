@@ -11,7 +11,7 @@ if we don't expand past that we could also use cookies to store layout data with
 ## NextJS
 This change to nextjs will require some lateral thinking to allow for the adaptation of the express code to work with nextjs as well as some 
 research into how the integration of this into the workflow will be done as we have almost exclusively used express in the past to build our backends.
-The same concept will apply with the express app where we will utilize a post request for receiving data and sending it off we will even be utilising a function per data type that will allow us to send all the different payloads if received to the right tables in the database allowing for us to split up all the data and normalize it with avgs from a set time frame that will then be returned to the frontend allowing us to utilize. This is because the webhook is passing all payloads through and not specificones so i will have to develop around this idea it will look something like the following
+The same concept will apply with the express app where we will utilize a post request for receiving data and sending it off we will even be utilizing a function per data type that will allow us to send all the different payloads if received to the right tables in the database allowing for us to split up all the data and normalize it with avgs from a set time frame that will then be returned to the frontend allowing us to utilize. This is because the webhook is passing all payloads through and not specific ones so I will have to develop around this idea it will look something like the following
 
 ```js
 // This is essentially psuedocode
@@ -49,6 +49,16 @@ app.post('/receive-data', async (req, res) => {
 
 ```
 
+## Backend (NEXT)
+
+1. 'npm i'
+2. Create a .env.local file it will take an input of `DATABASE_URL="INPUT_POSTGRES_URL"`
+3. You will need to expose the port to recievedata from ttn I have done this with NGROK 'ngrok https 3000'
+4. You will then need a webhook to forward this data you can follow what you see on mine [My TTN webhook](https://au1.cloud.thethings.network/console/applications/polytech-weather-station-test/integrations/webhooks/jackson) you will want
+to change the baseurl to match your url which will be gotten from ngrok
+
+
+## Depricated (Express)
 
 ## Express Logic some of this will be outdated and updated when we implement nextjs
 I am using a local postgres server currently we can change this in the future if we want to.
