@@ -66,3 +66,11 @@ Taking a look at the C++ code for CO2 sensors to work out why they aren't transm
 Vaughn has had a look at Ben's wireframe sketches. Agreed discussion with Tom who wants to visualise data would be beneficial, will follow up on Thursday.\
 Keiran is talking to Rob again about going up on the roof to sus out how we are securing the weather station sensors.\
 Having a user-friendly interface with the option to open widgets/models/new pages with moee in-depth information. 
+
+## Meeting notes 12/09
+To do: 
+* Finish reviewing staging and make required changes to push to main.
+* Update TTN wiki page on instructions of how to access TTN Console.
+* Move finished sensors onto the Weather-Station (Not test) on TTN.
+* Get the CO2 sensors to a finished state.
+* Get Dust & Temperature sensors working and sending data.
