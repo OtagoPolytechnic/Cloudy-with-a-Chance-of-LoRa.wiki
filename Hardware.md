@@ -72,3 +72,8 @@ Manual found [here](https://www.electusdistribution.co.nz/dbdocument/631671/xc37
 Library found [here](https://www.arduino.cc/reference/en/libraries/spl06-007/)\
 ![image](https://github.com/user-attachments/assets/c990593b-9e0a-47b2-b5e5-ef08e4122ff4)
 
+# XC3780 Duinotech Arduino Compatible Dust Sensor
+The small board has a SHARP GP2Y1014AU optical sensor onboard that uses an infrared LED and photoelectric transistor to detect reflected light from dust in the air. Fine particles as small as 0.8μm in diameter can be detected, including smoke particles, such as cigarette smoke.\
+![image](https://github.com/user-attachments/assets/4531734f-bb2a-4621-9fe9-0197b89f4c5c)
+
+
