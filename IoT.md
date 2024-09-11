@@ -1,3 +1,9 @@
+# Accessing and using The Things Network
+Access is via the link [found here.](https://au1.cloud.thethings.network/console/)\
+We have a Polytech account, found on the Keepass file supplied by the Operations team. [Keepass download.](https://keepass.info/)
+
+**FILL ME OUT**
+
 # What have we learnt?
 
 Internet of Things is when a large number of devices are connected to the Internet. These devices communicate with people and other devices or things, providing sensor data to storage solutions where the data can then be processed and analysed to learn more. 
