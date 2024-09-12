@@ -15,77 +15,75 @@ Connect to the database template with postgres user `sudo -u postgres psql templ
 ```
 -- Create the devices table
 CREATE TABLE devices (
-    device_id SERIAL PRIMARY KEY,
+    device_id INT PRIMARY KEY,
     device_name VARCHAR(255) NOT NULL
 );
 
 -- Create the temperature table
 CREATE TABLE temperature (
-    id SERIAL PRIMARY KEY,
+    timestamp TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
-    timestamp TIMESTAMP NOT NULL,
     temperature DECIMAL(5, 2),
-    UNIQUE(device_id, timestamp)
+    PRIMARY KEY (device_id, timestamp),
+    UNIQUE (device_id, timestamp)
 );
 
 -- Create the pressure table
 CREATE TABLE pressure (
-    id SERIAL PRIMARY KEY,
+    timestamp TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
-    timestamp TIMESTAMP NOT NULL,
     pressure DECIMAL(7, 2),
-    UNIQUE(device_id, timestamp)
+    PRIMARY KEY (device_id, timestamp),
+    UNIQUE (device_id, timestamp)
 );
 
 -- Create the humidity table
 CREATE TABLE humidity (
-    id SERIAL PRIMARY KEY,
+    timestamp TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
-    timestamp TIMESTAMP NOT NULL,
     humidity DECIMAL(5, 2),
-    UNIQUE(device_id, timestamp)
+    PRIMARY KEY (device_id, timestamp),
+    UNIQUE (device_id, timestamp)
 );
 
 -- Create the wind table
 CREATE TABLE wind (
-    id SERIAL PRIMARY KEY,
+    timestamp TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
-    timestamp TIMESTAMP NOT NULL,
     wind_speed DECIMAL(5, 2),
     wind_direction DECIMAL(5, 2),
-    UNIQUE(device_id, timestamp)
+    PRIMARY KEY (device_id, timestamp),
+    UNIQUE (device_id, timestamp)
 );
 
 -- Create the rain gauge table
 CREATE TABLE rain_gauge (
-    id SERIAL PRIMARY KEY,
+    timestamp TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
-    timestamp TIMESTAMP NOT NULL,
     rain_gauge DECIMAL(5, 2),
-    UNIQUE(device_id, timestamp)
+    PRIMARY KEY (device_id, timestamp),
+    UNIQUE (device_id, timestamp)
 );
 
 -- Create the dust table
 CREATE TABLE dust (
-    id SERIAL PRIMARY KEY,
+    timestamp TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
-    timestamp TIMESTAMP NOT NULL,
     dust DECIMAL(5, 2),
-    UNIQUE(device_id, timestamp)
+    PRIMARY KEY (device_id, timestamp),
+    UNIQUE (device_id, timestamp)
 );
 
--- Create images table
+-- Create the cloud images table
 CREATE TABLE cloud_images (
-    id SERIAL PRIMARY KEY,
-    timestamp TIMESTAMP NOT NULL,
+    timestamp TIMESTAMP PRIMARY KEY,
     image_data BYTEA
 );
 
---Create Cloud results table
+-- Create the AI result table
 CREATE TABLE ai_result (
-    id SERIAL PRIMARY KEY,
-    timestamp TIMESTAMP NOT NULL,
-    api_response JSONB NOT NULL -- Store the API response as JSON
+    timestamp TIMESTAMP PRIMARY KEY,
+    api_response JSONB NOT NULL
 );
 ```
 ## Allowing connections
