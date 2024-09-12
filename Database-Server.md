@@ -90,3 +90,26 @@ CREATE TABLE ai_result (
 This is stored in the .env file on the server, allowing a postgres connection. 
 `DATABASE_URL=postgres://{username}:{password}@{internal ip}:5432/{database name}`\
 5432 is the port used for Postgres.
+
+## PG_CRON
+I have used PostGres Cron jobs to help clear our images database after 48 hours to prevent the database from blowing out with images.\
+On the database server:\
+`sudo apt-get install postgresql-16-cron`\
+Changed the line in postgresql.conf to `shared_preload_libraries = 'pg_cron'`\
+The change requires a restart. `sudo systemctl restart postgresql`\
+In the database postgres: `CREATE EXTENSION pg_cron;`\
+Create a function:
+```
+CREATE OR REPLACE FUNCTION cleanup_old_cloud_images()
+RETURNS VOID AS $$
+BEGIN
+    DELETE FROM cloud_images
+    WHERE timestamp < NOW() - INTERVAL '48 hours';
+END;
+$$ LANGUAGE plpgsql;
+```
+Add a Cron schedule: `SELECT cron.schedule('cleanup_old_cloud_images', '0 * * * *', 'SELECT cleanup_old_cloud_images();');`
+
+
+
+
