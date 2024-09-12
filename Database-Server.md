@@ -21,7 +21,7 @@ CREATE TABLE devices (
 
 -- Create the temperature table
 CREATE TABLE temperature (
-    timestamp TIMESTAMP,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
     temperature DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
@@ -30,7 +30,7 @@ CREATE TABLE temperature (
 
 -- Create the pressure table
 CREATE TABLE pressure (
-    timestamp TIMESTAMP,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
     pressure DECIMAL(7, 2),
     PRIMARY KEY (device_id, timestamp),
@@ -39,7 +39,7 @@ CREATE TABLE pressure (
 
 -- Create the humidity table
 CREATE TABLE humidity (
-    timestamp TIMESTAMP,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
     humidity DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
@@ -48,7 +48,7 @@ CREATE TABLE humidity (
 
 -- Create the wind table
 CREATE TABLE wind (
-    timestamp TIMESTAMP,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
     wind_speed DECIMAL(5, 2),
     wind_direction DECIMAL(5, 2),
@@ -58,7 +58,7 @@ CREATE TABLE wind (
 
 -- Create the rain gauge table
 CREATE TABLE rain_gauge (
-    timestamp TIMESTAMP,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
     rain_gauge DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
@@ -67,7 +67,7 @@ CREATE TABLE rain_gauge (
 
 -- Create the dust table
 CREATE TABLE dust (
-    timestamp TIMESTAMP,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
     dust DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
@@ -76,13 +76,13 @@ CREATE TABLE dust (
 
 -- Create the cloud images table
 CREATE TABLE cloud_images (
-    timestamp TIMESTAMP PRIMARY KEY,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP PRIMARY KEY,
     image_data BYTEA
 );
 
--- Create the AI result table
+-- Create the AI results table
 CREATE TABLE ai_result (
-    timestamp TIMESTAMP PRIMARY KEY,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP PRIMARY KEY,
     api_response JSONB NOT NULL
 );
 ```
