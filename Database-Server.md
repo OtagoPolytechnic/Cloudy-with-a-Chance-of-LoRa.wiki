@@ -110,6 +110,12 @@ $$ LANGUAGE plpgsql;
 ```
 Add a Cron schedule: `SELECT cron.schedule('cleanup_old_cloud_images', '0 * * * *', 'SELECT cleanup_old_cloud_images();');`
 
-
+## Seed Data
+We need to make sure the device is inserted into the database table.
+The id will correlate to the fport and will be used to connect each of the devices to a table  
+```
+INSERT INTO devices (device_id, device_name)
+    VALUES (1, 'Dust Sensor');
+```
 
 
