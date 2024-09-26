@@ -64,7 +64,7 @@ Keiran is away, Vaughn will (hopefully) bring in header pins so we can finish CO
 ## Meeting notes 26/08
 Taking a look at the C++ code for CO2 sensors to work out why they aren't transmitting data.\
 Vaughn has had a look at Ben's wireframe sketches. Agreed discussion with Tom who wants to visualise data would be beneficial, will follow up on Thursday.\
-Keiran is talking to Rob again about going up on the roof to sus out how we are securing the weather station sensors.\
+Kieren is talking to Rob again about going up on the roof to sus out how we are securing the weather station sensors.\
 Having a user-friendly interface with the option to open widgets/models/new pages with moee in-depth information. 
 
 ## Meeting notes 12/09
@@ -79,3 +79,6 @@ To do:
 Website frontend updated by Ben.\
 Docker and server deployment tweaked by Samantha.\
 Gas sensor being worked on by Jackson.\
+Samantha to add more routes for data.\
+Tom wants an api key to take in data for his AI model.\
+Kieren is wanting to make it so the ttgo stops sleeping at a certain point.
