@@ -76,4 +76,4 @@ Library found [here](https://www.arduino.cc/reference/en/libraries/spl06-007/)\
 The small board has a SHARP GP2Y1014AU optical sensor onboard that uses an infrared LED and photoelectric transistor to detect reflected light from dust in the air. Fine particles as small as 0.8μm in diameter can be detected, including smoke particles, such as cigarette smoke.\
 ![image](https://github.com/user-attachments/assets/4531734f-bb2a-4621-9fe9-0197b89f4c5c)
 
-
+The Duinotech Arduino Compatible Dust Sensor typically provides readings in micrograms per cubic meter (µg/m³). This unit of measurement quantifies the concentration of dust particles in the air.
