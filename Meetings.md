@@ -74,3 +74,8 @@ To do:
 * Move finished sensors onto the Weather-Station (Not test) on TTN.
 * Get the CO2 sensors to a finished state.
 * Get Dust & Temperature sensors working and sending data.
+
+## Meeting notes 26/09
+Website frontend updated by Ben.\
+Docker and server deployment tweaked by Samantha.\
+Gas sensor being worked on by Jackson.\
