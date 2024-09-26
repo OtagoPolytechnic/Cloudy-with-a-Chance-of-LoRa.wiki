@@ -13,13 +13,11 @@ Connect to the database template with postgres user `sudo -u postgres psql templ
 ## Schema
 
 ```
--- Create the devices table
 CREATE TABLE devices (
     device_id INT PRIMARY KEY,
     device_name VARCHAR(255) NOT NULL
 );
 
--- Create the temperature table
 CREATE TABLE temperature (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
@@ -28,7 +26,6 @@ CREATE TABLE temperature (
     UNIQUE (device_id, timestamp)
 );
 
--- Create the pressure table
 CREATE TABLE pressure (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
@@ -46,7 +43,6 @@ CREATE TABLE humidity (
     UNIQUE (device_id, timestamp)
 );
 
--- Create the wind table
 CREATE TABLE wind (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
@@ -56,7 +52,6 @@ CREATE TABLE wind (
     UNIQUE (device_id, timestamp)
 );
 
--- Create the rain gauge table
 CREATE TABLE rain_gauge (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
@@ -65,7 +60,6 @@ CREATE TABLE rain_gauge (
     UNIQUE (device_id, timestamp)
 );
 
--- Create the dust table
 CREATE TABLE dust (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id INT REFERENCES devices(device_id),
@@ -74,16 +68,30 @@ CREATE TABLE dust (
     UNIQUE (device_id, timestamp)
 );
 
--- Create the cloud images table
 CREATE TABLE cloud_images (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP PRIMARY KEY,
     image_data BYTEA
 );
 
--- Create the AI results table
 CREATE TABLE ai_result (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP PRIMARY KEY,
     api_response JSONB NOT NULL
+);
+
+CREATE TABLE co2 (
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    device_id INT REFERENCES devices(device_id),
+    co2_level DECIMAL(5, 2),
+    PRIMARY KEY (device_id, timestamp),
+    UNIQUE (device_id, timestamp)
+);
+
+CREATE TABLE gas (
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    device_id INT REFERENCES devices(device_id),
+    gas_level DECIMAL(5, 2),
+    PRIMARY KEY (device_id, timestamp),
+    UNIQUE (device_id, timestamp)
 );
 ```
 ## Allowing connections
