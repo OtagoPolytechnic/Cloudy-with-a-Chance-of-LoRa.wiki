@@ -118,7 +118,7 @@ $$ LANGUAGE plpgsql;
 ```
 Add a Cron schedule: `SELECT cron.schedule('cleanup_old_cloud_images', '0 * * * *', 'SELECT cleanup_old_cloud_images();');`
 
-## Seed Data
+## Send Data
 We need to make sure the device is inserted into the database table.
 The id will correlate to the fport and will be used to connect each of the devices to a table  
 ```
@@ -126,4 +126,21 @@ INSERT INTO devices (device_id, device_name)
     VALUES (1, 'Dust Sensor');
 ```
 
+## Functions
+
+Temperature, grabbing the top 3 temperatures and averaging them.
+```
+CREATE OR REPLACE FUNCTION average_temp()
+RETURNS DECIMAL AS $$DECLARE    
+avg_temperature DECIMAL;BEGIN    
+SELECT ROUND(AVG(temperature), 2)    
+INTO avg_temperature    
+FROM (        
+SELECT temperature        
+FROM temperature        
+ORDER BY timestamp DESC        
+LIMIT 3) AS top_temperatures;    
+RETURN avg_temperature;END;
+$$ LANGUAGE plpgsql;
+```
 
