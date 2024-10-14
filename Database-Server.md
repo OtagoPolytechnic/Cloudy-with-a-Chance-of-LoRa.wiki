@@ -123,7 +123,7 @@ We need to make sure the device is inserted into the database table.
 The id will correlate to the fport and will be used to connect each of the devices to a table  
 ```
 INSERT INTO devices (device_id, device_name)
-    VALUES (1, 'Dust Sensor');
+    VALUES ('dust-sensor-01', 'Dust Sensor');
 ```
 
 ## Functions
