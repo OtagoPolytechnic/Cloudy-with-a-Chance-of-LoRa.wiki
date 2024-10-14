@@ -14,13 +14,13 @@ Connect to the database template with postgres user `sudo -u postgres psql templ
 
 ```
 CREATE TABLE devices (
-    device_id INT PRIMARY KEY,
+    device_id varchar(30) PRIMARY KEY,
     device_name VARCHAR(255) NOT NULL
 );
 
 CREATE TABLE temperature (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    device_id INT REFERENCES devices(device_id),
+    device_id varchar(30) REFERENCES devices(device_id),
     temperature DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
@@ -28,7 +28,7 @@ CREATE TABLE temperature (
 
 CREATE TABLE pressure (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    device_id INT REFERENCES devices(device_id),
+    device_id varchar(30) REFERENCES devices(device_id),
     pressure DECIMAL(7, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
@@ -37,7 +37,7 @@ CREATE TABLE pressure (
 -- Create the humidity table
 CREATE TABLE humidity (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    device_id INT REFERENCES devices(device_id),
+    device_id varchar(30) REFERENCES devices(device_id),
     humidity DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
@@ -45,7 +45,7 @@ CREATE TABLE humidity (
 
 CREATE TABLE wind (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    device_id INT REFERENCES devices(device_id),
+    device_id varchar(30) REFERENCES devices(device_id),
     wind_speed DECIMAL(5, 2),
     wind_direction DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
@@ -62,7 +62,7 @@ CREATE TABLE rain_gauge (
 
 CREATE TABLE dust (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    device_id INT REFERENCES devices(device_id),
+    device_id varchar(30) REFERENCES devices(device_id),
     dust DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
@@ -80,7 +80,7 @@ CREATE TABLE ai_result (
 
 CREATE TABLE co2 (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    device_id INT REFERENCES devices(device_id),
+    device_id varchar(30) REFERENCES devices(device_id),
     co2_level DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
@@ -88,7 +88,7 @@ CREATE TABLE co2 (
 
 CREATE TABLE gas (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    device_id INT REFERENCES devices(device_id),
+    device_id varchar(30) REFERENCES devices(device_id),
     gas_level DECIMAL(5, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
