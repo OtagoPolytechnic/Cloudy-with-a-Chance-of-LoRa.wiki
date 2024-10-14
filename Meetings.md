@@ -82,3 +82,8 @@ Gas sensor being worked on by Jackson.\
 Samantha to add more routes for data.\
 Tom wants an api key to take in data for his AI model.\
 Kieren is wanting to make it so the ttgo stops sleeping at a certain point.
+
+## Meeting notes 14/10
+Kieren got the TTGO to stop sleeping so we have made a plan to put our sensors on the roof on the 24th.\
+Backend/Docker needs fixed after additional routes for the API were added.\
+Frontend can have live data added once Backend issues are fixed. 
