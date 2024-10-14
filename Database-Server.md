@@ -124,8 +124,9 @@ The id will correlate to the fport and will be used to connect each of the devic
 ```
 INSERT INTO devices (device_id, device_name)
     VALUES ('dust-sensor-01', 'Dust Sensor');
+INSERT INTO devices (device_id, device_name)
+    VALUES ('weather-station-01', 'Master Board');
 ```
-
 ## Functions
 
 Temperature, grabbing the top 3 temperatures and averaging them.
