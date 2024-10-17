@@ -47,7 +47,7 @@ CREATE TABLE wind (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id varchar(30) REFERENCES devices(device_id),
     wind_speed DECIMAL(5, 2),
-    wind_direction DECIMAL(5, 2),
+    wind_direction varchar(3),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
 );
