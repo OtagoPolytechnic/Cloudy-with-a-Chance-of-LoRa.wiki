@@ -77,3 +77,20 @@ The small board has a SHARP GP2Y1014AU optical sensor onboard that uses an infra
 ![image](https://github.com/user-attachments/assets/4531734f-bb2a-4621-9fe9-0197b89f4c5c)
 
 The Duinotech Arduino Compatible Dust Sensor typically provides readings in micrograms per cubic meter (µg/m³). This unit of measurement quantifies the concentration of dust particles in the air.
+
+# Duinotech Arduino Compatible Air Quality Sensor
+https://www.jaycar.co.nz/duinotech-arduino-compatible-air-quality-sensor-with-co2-and-temperature/p/XC3782\
+This air quality sensor can detect a wide range of volatile organic compounds (TVOCs), including equivalent carbon dioxide (eCO2) and metal oxide (MOX) levels. It also features a 10K precision 1% NTC thermistor, which can be used to measure the specific temperature in the environment. Equivalent carbon dioxide (eCO2) is measured in the range of 400 to 8192ppm (parts per million), and various volatile organic compounds (TVOC) ranges from 0 to 1187ppb (parts per billion). Includes 3mm mounting holes for fixed applications. 
+
+Payload formatter:
+```
+function Decoder(bytes, fPort) {
+    var co2 = (bytes[0] | (bytes[1] << 8)); // Combine low and high bytes for CO2
+    var tvoc = (bytes[2] | (bytes[3] << 8)); // Combine low and high bytes for TVOC
+    
+    return {
+        co2: co2,
+        tvoc: tvoc
+    };
+}
+```
