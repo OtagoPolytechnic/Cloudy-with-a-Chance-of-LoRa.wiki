@@ -81,7 +81,7 @@ CREATE TABLE ai_result (
 CREATE TABLE co2 (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id varchar(30) REFERENCES devices(device_id),
-    co2_level DECIMAL(5, 2),
+    co2_level DECIMAL(7, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
 );
@@ -89,7 +89,7 @@ CREATE TABLE co2 (
 CREATE TABLE gas (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id varchar(30) REFERENCES devices(device_id),
-    gas_level DECIMAL(5, 2),
+    gas_level DECIMAL(7, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
 );
