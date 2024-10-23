@@ -128,6 +128,8 @@ INSERT INTO devices (device_id, device_name)
     VALUES ('weather-station-01', 'Master Board');
 INSERT INTO devices (device_id, device_name)
     VALUES('gas-sensor-01', 'Gas Sensor');
+ INSERT INTO devices (device_id, device_name)
+    VALUES('temp-humidity', 'Temperature & Humidity Sensor');
 ```
 ## Functions
 
