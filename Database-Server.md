@@ -54,10 +54,9 @@ CREATE TABLE wind (
 
 CREATE TABLE rain_gauge (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    device_id INT REFERENCES devices(device_id),
+    device_id varchar(30) REFERENCES devices(device_id),
     rain_gauge DECIMAL(5, 2),
-    PRIMARY KEY (device_id, timestamp),
-    UNIQUE (device_id, timestamp)
+    PRIMARY KEY (device_id, timestamp)
 );
 
 CREATE TABLE dust (
