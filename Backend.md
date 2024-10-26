@@ -53,6 +53,7 @@ app.post('/receive-data', async (req, res) => {
 
 1. `npm i`
 2. Create a .env.local file it will take an input of `DATABASE_URL="INPUT_POSTGRES_URL"`
+   - We now have a password field for authenticating Post requests and large Get Requests `PASSWORD="INPUT PASSWORD"`
 3. You will need to expose the port to recievedata from ttn I have done this with NGROK 'ngrok https 3000'
 4. You will then need a webhook to forward this data you can follow what you see on mine [My TTN webhook](https://au1.cloud.thethings.network/console/applications/polytech-weather-station-test/integrations/webhooks/jackson) you will want
 to change the baseurl to match your url which will be gotten from ngrok
