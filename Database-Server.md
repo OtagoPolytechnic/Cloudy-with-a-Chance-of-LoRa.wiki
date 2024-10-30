@@ -34,7 +34,6 @@ CREATE TABLE pressure (
     UNIQUE (device_id, timestamp)
 );
 
--- Create the humidity table
 CREATE TABLE humidity (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id varchar(30) REFERENCES devices(device_id),
