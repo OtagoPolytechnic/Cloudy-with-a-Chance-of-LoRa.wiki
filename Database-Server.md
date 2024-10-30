@@ -148,3 +148,28 @@ RETURN avg_temperature;END;
 $$ LANGUAGE plpgsql;
 ```
 
+Last 7 days of temperature averaged by day
+```
+CREATE OR REPLACE FUNCTION get_last_7_days_avg_temperatures()
+RETURNS TABLE(day DATE, day_of_week TEXT, avg_temperature DECIMAL(5,2)) AS $$
+BEGIN
+    RETURN QUERY
+    SELECT 
+        DATE_TRUNC('day', timestamp)::DATE AS day,  -- Cast to DATE
+        TO_CHAR(timestamp, 'Day') AS day_of_week,
+        ROUND(AVG(temperature), 2)::DECIMAL(5,2) AS avg_temperature  -- Round and cast to 2 decimals
+    FROM 
+        temperature
+    WHERE 
+        timestamp >= NOW() - INTERVAL '7 days'
+    GROUP BY 
+        day, day_of_week
+    ORDER BY 
+        day DESC;
+END;
+$$ LANGUAGE plpgsql;
+```
+![image](https://github.com/user-attachments/assets/70513e1b-2dec-4852-b350-272b77196417)
+
+
+
