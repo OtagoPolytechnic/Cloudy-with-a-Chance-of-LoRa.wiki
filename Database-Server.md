@@ -148,6 +148,36 @@ RETURN avg_temperature;END;
 $$ LANGUAGE plpgsql;
 ```
 
+Return 7 or 30 day average of data. This wont accept incorrect values
+```
+CREATE OR REPLACE FUNCTION get_daily_avg_data(table_name TEXT, column_name TEXT, days_interval INT)
+RETURNS TABLE(day DATE, day_of_week TEXT, avg_value DECIMAL(7,2)) AS $$
+DECLARE
+    query TEXT;
+BEGIN
+    -- Check if days_interval is either 7 or 30; if not, raise an exception
+    IF days_interval != 7 AND days_interval != 30 THEN
+        RAISE EXCEPTION 'Invalid days_interval: %; only 7 or 30 are allowed.', days_interval;
+    END IF;
+    query := format(
+        'SELECT 
+            DATE_TRUNC(''day'', timestamp)::DATE AS day,
+            TO_CHAR(timestamp, ''Day'') AS day_of_week,
+            ROUND(AVG(%I), 2)::DECIMAL(7,2) AS avg_value
+         FROM %I
+         WHERE timestamp >= NOW() - INTERVAL ''1 day'' * ($1 - 1)
+         GROUP BY day, day_of_week
+         ORDER BY day DESC',
+        column_name, table_name
+    );
+
+    -- Execute the dynamic query and return the result
+    RETURN QUERY EXECUTE query USING days_interval;
+END;
+$$ LANGUAGE plpgsql;
+```
+
+### Old
 Last 7 days of temperature averaged by day
 ```
 CREATE OR REPLACE FUNCTION get_last_7_days_avg_temperatures()
