@@ -21,7 +21,7 @@ CREATE TABLE devices (
 CREATE TABLE temperature (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id varchar(30) REFERENCES devices(device_id),
-    temperature DECIMAL(5, 2),
+    temperature DECIMAL(7, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
 );
@@ -37,7 +37,7 @@ CREATE TABLE pressure (
 CREATE TABLE humidity (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id varchar(30) REFERENCES devices(device_id),
-    humidity DECIMAL(5, 2),
+    humidity DECIMAL(7, 2),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
 );
@@ -45,7 +45,7 @@ CREATE TABLE humidity (
 CREATE TABLE wind (
     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     device_id varchar(30) REFERENCES devices(device_id),
-    wind_speed DECIMAL(5, 2),
+    wind_speed DECIMAL(6, 3),
     wind_direction varchar(3),
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
