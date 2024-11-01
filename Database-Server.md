@@ -175,7 +175,30 @@ BEGIN
 END;
 $$ LANGUAGE plpgsql;
 ```
+24 hour average:
+```
+CREATE OR REPLACE FUNCTION get_hourly_avg_data(table_name TEXT, column_name TEXT)
+RETURNS TABLE(hour TIMESTAMP, avg_value DECIMAL(7,2)) AS $$
+DECLARE
+    query TEXT;
+BEGIN
+    -- Build the dynamic SQL query for hourly data over the last 24 hours
+    query := format(
+        'SELECT 
+            DATE_TRUNC(''hour'', timestamp) AS hour,
+            ROUND(AVG(%I), 2)::DECIMAL(7,2) AS avg_value
+         FROM %I
+         WHERE timestamp >= NOW() - INTERVAL ''24 hours''
+         GROUP BY hour
+         ORDER BY hour DESC',
+        column_name, table_name
+    );
 
+    -- Execute the dynamic query and return the result
+    RETURN QUERY EXECUTE query;
+END;
+$$ LANGUAGE plpgsql;
+```
 ### Old
 Last 7 days of temperature averaged by day
 ```
