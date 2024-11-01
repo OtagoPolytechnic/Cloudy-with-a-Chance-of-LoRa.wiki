@@ -206,27 +206,25 @@ Rainfall calculation
 ```
 CREATE OR REPLACE FUNCTION calculate_rainfall()
 RETURNS TRIGGER AS $$
-DECLARE
-    previous_value DECIMAL(5, 2);
-    rainfall_increment DECIMAL(5, 4) := 0.2794; -- mm per tick
-BEGIN
-    -- Use PERFORM instead of SELECT when fetching without returning a result
-    PERFORM rain_gauge INTO previous_value
-    FROM rain_gauge
-    WHERE device_id = NEW.device_id
-    ORDER BY timestamp DESC
-    LIMIT 1
-    OFFSET 1;
-
-    -- Rest of the logic remains the same
-    IF previous_value IS NOT NULL AND NEW.rain_gauge = previous_value + 1 THEN
-        INSERT INTO rainfall_measurement (timestamp, device_id, rainfall_mm)
-        VALUES (NEW.timestamp, NEW.device_id, rainfall_increment);
-    END IF;
-
-    RETURN NEW;
-END;
-$$ LANGUAGE plpgsql;
+DECLARE    
+previous_value DECIMAL(5, 2);    
+rainfall_increment DECIMAL(5, 4) := 0.2794; -- mm per tick    
+rainfall_amount DECIMAL(5, 4);
+BEGIN    
+SELECT rain_gauge INTO previous_value    
+FROM rain_gauge    
+WHERE device_id = NEW.device_id    
+ORDER BY timestamp DESC    
+LIMIT 1    
+OFFSET 1;     
+IF previous_value IS NOT NULL THEN        -- Calculate the difference in ticks        
+rainfall_amount := (NEW.rain_gauge - previous_value) * rainfall_increment;        -- Ensure non-negative rainfall and insert it into rainfall_measurement        INSERT INTO rainfall_measurement (timestamp, device_id, rainfall_mm)        
+VALUES (NEW.timestamp, NEW.device_id, GREATEST(rainfall_amount, 0));    
+ELSE        -- For the first entry, if no previous value, log 0 rainfall        
+INSERT INTO rainfall_measurement (timestamp, device_id, rainfall_mm)        
+VALUES (NEW.timestamp, NEW.device_id, 0);    
+END IF;    
+RETURN NEW;
 ```
 
 ## Trigger for rainfall
