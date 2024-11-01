@@ -91,6 +91,12 @@ CREATE TABLE gas (
     PRIMARY KEY (device_id, timestamp),
     UNIQUE (device_id, timestamp)
 );
+
+CREATE TABLE rainfall_measurement (
+    timestamp TIMESTAMP,
+    device_id VARCHAR(30),
+    rainfall_mm DECIMAL(5, 4)
+);
 ```
 ## Allowing connections
 This is stored in the .env file on the server, allowing a postgres connection. 
