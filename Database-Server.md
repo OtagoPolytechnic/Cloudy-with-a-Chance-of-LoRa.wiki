@@ -182,7 +182,6 @@ RETURNS TABLE(hour TIMESTAMP, avg_value DECIMAL(7,2)) AS $$
 DECLARE
     query TEXT;
 BEGIN
-    -- Build the dynamic SQL query for hourly data over the last 24 hours
     query := format(
         'SELECT 
             DATE_TRUNC(''hour'', timestamp) AS hour,
@@ -193,8 +192,6 @@ BEGIN
          ORDER BY hour DESC',
         column_name, table_name
     );
-
-    -- Execute the dynamic query and return the result
     RETURN QUERY EXECUTE query;
 END;
 $$ LANGUAGE plpgsql;
