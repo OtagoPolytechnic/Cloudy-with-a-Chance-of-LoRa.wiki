@@ -52,9 +52,34 @@ The code for a CO2 sensor is found [here.](https://github.com/OtagoPolytechnic/C
 
 Register a new device on [The Things Network Sandbox](https://au1.cloud.thethings.network/console)
 
-
-
 ![image](https://github.com/user-attachments/assets/b500c6ad-0d62-4061-bbb9-632db5f31e08)
 
 ![image](https://github.com/user-attachments/assets/23e3d278-a663-4f1f-b118-87a5b81ba7c5)
+
+Custom Javascript payload formatter:
+```
+function Decoder(bytes, port) {
+  if (bytes.length !== 4) {
+    return null; // Invalid payload length
+  }
+
+  let decoded = {};
+
+  // Combine bytes into 16-bit integers
+  let tempRaw = (bytes[1] << 8) | bytes[0]; // Temperature is in the first two bytes
+  let co2Raw = (bytes[3] << 8) | bytes[2];  // CO2 concentration is in the last two bytes
+
+  // Decode temperature and CO2
+  // Temperature is scaled by 100 (fixed-point with 2 decimal places)
+  let temperature = tempRaw / 100.0;
+
+  // CO2 concentration is directly used
+  let CO2 = co2Raw;
+
+  decoded.temperature = temperature;
+  decoded.CO2 = CO2;
+
+  return decoded;
+}
+```
 
