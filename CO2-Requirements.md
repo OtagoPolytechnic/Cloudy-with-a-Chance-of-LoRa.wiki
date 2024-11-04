@@ -47,4 +47,9 @@ Use bluetack to hold this in if there isn't a clamp available. just be mindful t
 
 ![co2_sensor_under](https://github.com/user-attachments/assets/80332eef-3a02-40c0-8b49-3fc6aa8093e9)  
 
-# To be continued
+# Code for CO2
+The code for a CO2 sensor is found [here.](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/tree/main/sensors/co2_sensor_32u4)
+
+Register a new device on [The Things Network Sandbox](https://au1.cloud.thethings.network/console)
+![image](https://github.com/user-attachments/assets/7e77bd49-e8ef-4303-a6d4-1f42bbe20294)
+![image](https://github.com/user-attachments/assets/22d5145b-ebff-4847-80ef-ba1b06b824d0)
