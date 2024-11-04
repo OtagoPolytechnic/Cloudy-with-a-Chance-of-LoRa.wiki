@@ -48,7 +48,7 @@ Use bluetack to hold this in if there isn't a clamp available. just be mindful t
 ![co2_sensor_under](https://github.com/user-attachments/assets/80332eef-3a02-40c0-8b49-3fc6aa8093e9)  
 
 # Code for CO2
-The code for a CO2 sensor is found [here.](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/tree/main/sensors/co2_sensor_32u4)
+The code for a CO2 sensor is found [here.](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/tree/staging/sensors/co2_sensor_32u4)
 
 Using the Arduino IDE ensure the TinyLora Library is loaded via Sketch > Add .ZIP library\
 ![image](https://github.com/user-attachments/assets/c042e491-8475-4b37-8948-b377a839c095)
