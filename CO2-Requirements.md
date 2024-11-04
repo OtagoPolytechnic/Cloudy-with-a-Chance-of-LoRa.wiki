@@ -52,12 +52,9 @@ The code for a CO2 sensor is found [here.](https://github.com/OtagoPolytechnic/C
 
 Register a new device on [The Things Network Sandbox](https://au1.cloud.thethings.network/console)
 
-Use Australia 915-928MHz and LoRaWAN 1.0.2\
-![image](https://github.com/user-attachments/assets/19f7213f-3bcc-474c-a0b8-c6ed2612a281)
 
 
-Randomly generate the DevEUI and Appkey.\
-![image](https://github.com/user-attachments/assets/22d5145b-ebff-4847-80ef-ba1b06b824d0)
+![image](https://github.com/user-attachments/assets/b500c6ad-0d62-4061-bbb9-632db5f31e08)
 
-
+![image](https://github.com/user-attachments/assets/23e3d278-a663-4f1f-b118-87a5b81ba7c5)
 
