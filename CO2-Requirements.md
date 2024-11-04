@@ -50,6 +50,9 @@ Use bluetack to hold this in if there isn't a clamp available. just be mindful t
 # Code for CO2
 The code for a CO2 sensor is found [here.](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/tree/main/sensors/co2_sensor_32u4)
 
+Using the Arduino IDE ensure the TinyLora Library is loaded via Sketch > Add .ZIP library\
+![image](https://github.com/user-attachments/assets/c042e491-8475-4b37-8948-b377a839c095)
+
 Register a new device on [The Things Network Sandbox](https://au1.cloud.thethings.network/console)
 
 ![image](https://github.com/user-attachments/assets/b500c6ad-0d62-4061-bbb9-632db5f31e08)
