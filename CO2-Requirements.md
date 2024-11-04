@@ -51,5 +51,10 @@ Use bluetack to hold this in if there isn't a clamp available. just be mindful t
 The code for a CO2 sensor is found [here.](https://github.com/OtagoPolytechnic/Cloudy-with-a-Chance-of-LoRa/tree/main/sensors/co2_sensor_32u4)
 
 Register a new device on [The Things Network Sandbox](https://au1.cloud.thethings.network/console)
+Use Australia 915-928MHz and LoRaWAN 1.0.3\
 ![image](https://github.com/user-attachments/assets/7e77bd49-e8ef-4303-a6d4-1f42bbe20294)
+
+Randomly generate the DevEUI and Appkey.\
 ![image](https://github.com/user-attachments/assets/22d5145b-ebff-4847-80ef-ba1b06b824d0)
+
+
