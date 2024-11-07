@@ -25,23 +25,54 @@ Create a configuration file for the app.\
 `sudo vim /etc/nginx/sites-available/default`
 ```
 server {
-
         server_name weather.op-bit.nz;
 
-        root /home/IOTWeather/Cloudy-with-a-Chance-of-LoRa/; # Path to the build directory
-        index index.html index.htm index.nginx-debian.html;
+        root /home/IOTWeather/Cloudy-with-a-Chance-of-LoRa/fullstack/; # Path to the build directory
+        index index.html;
 
-        #Frontend
+        # Frontend
         location / {
-                proxy_pass http://10.6.0.10:42335;
+                proxy_pass http://10.6.0.10:3000;
                 proxy_set_header Host $host;
                 proxy_set_header X-Real-IP $remote_addr;
                 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
                 proxy_set_header X-Forwarded-Proto $scheme;
+
+                add_header Access-Control-Allow-Origin *;
+        add_header Access-Control-Allow-Methods "GET, POST, OPTIONS, PUT, DELETE";
+        add_header Access-Control-Allow-Headers "Authorization, Content-Type, X-Requested-With";
         }
 
+        # Backend service
+        location /api {
+             proxy_pass http://10.6.0.10:3000;
+             proxy_set_header Host $host;
+             proxy_set_header X-Real-IP $remote_addr;
+             proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+             proxy_set_header X-Forwarded-Proto $scheme;
+
+        add_header Access-Control-Allow-Origin *;
+        add_header Access-Control-Allow-Methods "GET, POST, OPTIONS, PUT, DELETE";
+        add_header Access-Control-Allow-Headers "Authorization, Content-Type, X-Requested-With";
+}
+        client_max_body_size 50M;
+        # Backend service (FastAPI on /analyze)
+    location /analyze {
+        proxy_pass http://10.6.0.10:8000/analyze;  # FastAPI service running on port 8000
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+
+        add_header Access-Control-Allow-Origin *;
+        add_header Access-Control-Allow-Methods "GET, POST, OPTIONS, PUT, DELETE";
+        add_header Access-Control-Allow-Headers "Authorization, Content-Type, X-Requested-With";
+    }
+
+    #Certbot configuration for HTTPS
     listen [::]:443 ssl ipv6only=on; # managed by Certbot
     listen 443 ssl; # managed by Certbot
+
     ssl_certificate /etc/letsencrypt/live/weather.op-bit.nz/fullchain.pem; # managed by Certbot
     ssl_certificate_key /etc/letsencrypt/live/weather.op-bit.nz/privkey.pem; # managed by Certbot
     include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
@@ -50,6 +81,7 @@ server {
 }
 
 server {
+  # Redirect for HTTP to HTTPS
     if ($host = weather.op-bit.nz) {
         return 301 https://$host$request_uri;
     } # managed by Certbot
@@ -58,9 +90,9 @@ server {
         listen 80 default_server;
         listen [::]:80 default_server;
 
-        server_name weather.op-bit.nz;
-    return 404; # managed by Certbot
+    server_name weather.op-bit.nz;
 }
+
 ```
 Activate the conf file:\
 `sudo ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/`
