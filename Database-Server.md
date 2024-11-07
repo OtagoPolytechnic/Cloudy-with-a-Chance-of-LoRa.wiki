@@ -122,6 +122,9 @@ $$ LANGUAGE plpgsql;
 ```
 Add a Cron schedule: `SELECT cron.schedule('cleanup_old_cloud_images', '0 * * * *', 'SELECT cleanup_old_cloud_images();');`
 
+Cron schedule for backups:\
+`SELECT cron.schedule('0 0 * * *', $$pg_dump -U weather_admin -h localhost weather > /home/weather-app/backup/backup_$(date +\%Y\%m\%d).sql$$);`
+
 ## Send Data
 We need to make sure the device is inserted into the database table.
 The id will correlate to the fport and will be used to connect each of the devices to a table  
