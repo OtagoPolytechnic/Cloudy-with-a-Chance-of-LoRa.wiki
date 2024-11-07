@@ -7,13 +7,17 @@ Select the following:\
 Add a JoinEUI that is unique.\
 After that you can test the code!
 
-### Setup Payload Formatter
+## For ABP devices
+once the device is registered, go to Settings, then scroll down to Network Layer and Expand. Scroll down to Advanced MAC Settings and check "Resets Frame Counters"\
+![image](https://github.com/user-attachments/assets/a0b981a7-dacf-468d-82eb-e64a04a3cdbe)
+
+## Setup Payload Formatter
 
 A payload formatter will need to be set up to convert the data from the sensors into a payload the backend can read.
 
 ![image](https://github.com/user-attachments/assets/0b7b91ad-209c-428d-8d3a-8bc3965dbd70)
 
-An example formatter is;
+### Weather-Station-01
 ```
 function Decoder(bytes, port) {
   if (bytes.length !== 10) {
@@ -44,7 +48,44 @@ function Decoder(bytes, port) {
 }
 ```
 
+### Gas-Sensor-01
+```
+function Decoder(bytes, fPort) {
+    var co2 = (bytes[0] | (bytes[1] << 8)); // Combine low and high bytes for CO2
+    var tvoc = (bytes[2] | (bytes[3] << 8)); // Combine low and high bytes for TVOC
+    
+    return {
+        co2: co2,
+        tvoc: tvoc
+    };
+}
+```
 
-## For ABP devices
-once the device is registered, go to Settings, then scroll down to Network Layer and Expand. Scroll down to Advanced MAC Settings and check "Resets Frame Counters"\
-![image](https://github.com/user-attachments/assets/a0b981a7-dacf-468d-82eb-e64a04a3cdbe)
+### Temp-Humidity
+```
+// Decoder for the payload
+function decodeUplink(input) {
+  var bytes = input.bytes;
+  // Extract humidity (first 2 bytes)
+  var humidity = ((bytes[1] << 8) | bytes[0]) / 100;
+  // Extract temperature (next 2 bytes)
+  var temperature = ((bytes[3] << 8) | bytes[2]) / 100;
+  // Return the decoded data as a JSON object
+  return {
+    data: {
+      humidity: humidity,
+      temperature: temperature
+    }
+  };
+}
+```
+
+### Dust-Sensor-01
+```
+function Decoder(bytes, port) {
+  var dustDensity = (bytes[0] | (bytes[1] << 8)) / 100; // Decode the payload
+  return {
+    dustDensity: dustDensity
+  };
+}
+```
