@@ -82,6 +82,18 @@ function Decoder(bytes, fPort) {
 }
 ```
 
-## Weather Station Setup
+# Weather Station Setup
 
-# Master Slave Setup
+## Master Slave Setup
+The main weather station has 2 node devices. The master (TTGO) gets the data from the slave (feather) and the baramoter and uploads to LoRa. The slave has an I2C address of 0x08.
+
+### Master
+
+This is a TTGO esp32 module with a LoRa radio. Every 10 minutes it gets the data from the slave device and the baraometer, creates a payload and then sends it to TTN.
+
+### Slave
+
+This is a feather module. It uses the 2 inturrupts to keep track of the wind speed and the rain guage. The rain guage sends a pulse every 0.27mm of rain. This is sent as a number of pulses to TTN. This is reset every 12 hours.
+
+The wind speed is also a pulse generator that generates 1 pulse per 2.4m/s of wind speed. It is averaged out and reset every time the master requests data (10 minutes).
+
