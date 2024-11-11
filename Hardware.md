@@ -81,3 +81,7 @@ function Decoder(bytes, fPort) {
     };
 }
 ```
+
+## Weather Station Setup
+
+# Master Slave Setup
