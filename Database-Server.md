@@ -210,9 +210,9 @@ Rainfall calculation
 CREATE OR REPLACE FUNCTION calculate_rainfall()
 RETURNS TRIGGER AS $$
 DECLARE
-    previous_value DECIMAL(5, 2);
-    rainfall_increment DECIMAL(5, 4) := 0.2794; -- mm per tick
-    rainfall_amount DECIMAL(5, 4);
+    previous_value DECIMAL(6, 4);
+    rainfall_increment DECIMAL(6, 4) := 0.2794; -- mm per tick
+    rainfall_amount DECIMAL(6, 4);
 BEGIN
     -- Retrieve the previous rain_gauge value for the same device
     SELECT rain_gauge INTO previous_value
@@ -227,11 +227,11 @@ BEGIN
         -- Calculate the difference in ticks
         rainfall_amount := (NEW.rain_gauge - previous_value) * rainfall_increment;
 
-        -- Ensure non-negative rainfall and insert it into rainfall_measurement
+        -- Ensure non-negative rainfall and insert into rainfall_measurement
         INSERT INTO rainfall_measurement (timestamp, device_id, rainfall_mm)
         VALUES (NEW.timestamp, NEW.device_id, GREATEST(rainfall_amount, 0));
     ELSE
-        -- For the first entry, if no previous value, log 0 rainfall
+        -- if no previous value, log 0 rainfall
         INSERT INTO rainfall_measurement (timestamp, device_id, rainfall_mm)
         VALUES (NEW.timestamp, NEW.device_id, 0);
     END IF;
@@ -239,6 +239,7 @@ BEGIN
     RETURN NEW;
 END;
 $$ LANGUAGE plpgsql;
+
 ```
 
 ## Trigger for rainfall
