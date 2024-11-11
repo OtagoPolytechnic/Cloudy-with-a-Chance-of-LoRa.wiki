@@ -3,6 +3,10 @@ List all possible sensors links and their usage
 ### Anemometer - wind speed
  Direction
 https://www.digikey.co.nz/en/products/detail/sparkfun-electronics/SEN-15901/11570533?_gl=1*8oj68p*_up*MQ..&gclid=EAIaIQobChMIyKnWhNPShwMV7mQPAh0kFyVGEAQYCCABEgIN1PD_BwE
+
+Manual:
+https://cdn.sparkfun.com/assets/d/1/e/0/6/DS-15901-Weather_Meter.pdf
+
 Features:
 * Compact size, easy to carry, easy to install
 * Long signal transmission distance, strong anti-interference ability
