@@ -14,38 +14,117 @@ research into how the integration of this into the workflow will be done as we h
 The same concept will apply with the express app where we will utilize a post request for receiving data and sending it off we will even be utilizing a function per data type that will allow us to send all the different payloads if received to the right tables in the database allowing for us to split up all the data and normalize it with avgs from a set time frame that will then be returned to the frontend allowing us to utilize. This is because the webhook is passing all payloads through and not specific ones so I will have to develop around this idea it will look something like the following
 
 ```js
-// This is essentially psuedocode
-// From my research the way we deal with the request functions will be adapted and different 
-// to work with next this is currently an example of Express
-app.post('/receive-data', async (req, res) => {
-    try {
-      //All of this data except deviceid will be considered optional as they will not always be appearing in the payload
-      const device_id = req.body.end_device_ids.device_id;
-      const humidity? = req.body.uplink_message.decoded_payload.humidity;
-      const temperature? = req.body.uplink_message.decoded_payload.temperature;
+import {
+  DustData,
+  TemperatureData,
+  PressureData,
+  CO2Data,
+  GasData,
+  WindData,
+  RainData,
+  HumidityData,
+} from '@/app/utils/receive-data-helper';
+export const dynamic = 'force-dynamic';
 
-      // this will be the logic we will follow for all of the data types allowing for the most optimal solution we have come up with
-      if(temp){
-          postTemp(device_id, temperature)
-      }
-      if(humidity){
-         posthum(device_id, humidity)
-     }
-  
-      res.status(200).send('Data received');
-    } catch (err) {
-      console.error(err);
-      res.status(500).send('Server Error');
-    }
-  });
+export const POST = async (request) => {
+  try {
+    const authHeader = request.headers.get('authorization');
+    const data = await request.json();
+    let send = [];
+    /**
+     * Since the webhook will send all data we will  the data
+     * into different tables based on there data type
+     */
 
-    //All of the external functions will resemble something like this and be imported into /receivedata
-    posttemp(device_id, temperature){
-      await pool.query(
-        'INSERT INTO sensor_data (device_id, temperature) VALUES ($1, $2)',
-        [device_id, temperature]
+    const decodedPayload = data.uplink_message?.decoded_payload;
+
+    if (!decodedPayload) {
+      return new Response(
+        JSON.stringify({ message: 'Decoded payload is required' }),
+        {
+          headers: {
+            'Content-Type': 'application/json',
+            'Access-Control-Allow-Origin': '*',
+            'Access-Control-Allow-Methods': 'POST',
+          },
+          status: 400,
+        },
       );
     }
+
+    const device_id = data.end_device_ids.device_id;
+    const temperature = decodedPayload.temperature ?? null;
+    const pressure = decodedPayload.pressure ?? null;
+    const co2_level = decodedPayload.co2 ?? null;
+    const gas_level = decodedPayload.tvoc ?? null;
+    const dust = decodedPayload.dustDensity ?? null;
+    const wind_speed = decodedPayload.windSpeed ?? null;
+    const wind_direction = decodedPayload.windDir ?? null;
+    let rain_gauge = decodedPayload.rain ?? null;
+    const humidity = decodedPayload.humidity ?? null;
+
+    const sensorData = [
+      { condition: dust, fetchData: DustData },
+      { condition: temperature, fetchData: TemperatureData },
+      { condition: pressure, fetchData: PressureData },
+      { condition: co2_level, fetchData: CO2Data },
+      { condition: gas_level, fetchData: GasData },
+      { condition: wind_direction && wind_speed, fetchData: WindData },
+      { condition: rain_gauge, fetchData: RainData },
+      { condition: humidity, fetchData: HumidityData },
+    ];
+
+    for (const { condition, fetchData } of sensorData) {
+      if (condition) {
+        const results = await fetchData(
+          device_id,
+          ...(Array.isArray(condition) ? condition : [condition]),
+        );
+        send.push(results);
+      }
+    }
+
+    if (!authHeader) return new Response('Authentication Required');
+
+    const splitAuth = authHeader.split(' ')[1];
+
+    if (splitAuth !== process.env.PASSWORD)
+      return new Response('You are not authorized to post');
+
+    if (!device_id) {
+      return new Response(
+        JSON.stringify({ message: 'Device ID is required' }),
+        {
+          headers: {
+            'Content-Type': 'application/json',
+            'Access-Control-Allow-Origin': '*', // Allow all origins
+            'Access-Control-Allow-Methods': 'POST', // Allow POST method
+          },
+          status: 400,
+        },
+      );
+    }
+
+
+    return new Response(JSON.stringify(send), {
+      headers: {
+        'Content-Type': 'application/json',
+        'Access-Control-Allow-Origin': '*', // Allow all origins
+        'Access-Control-Allow-Methods': 'POST', // Allow POST method
+      },
+      status: 200,
+    });
+  } catch (err) {
+    return new Response(JSON.stringify({ message: err.message }), {
+      headers: {
+        'Content-Type': 'application/json',
+        'Access-Control-Allow-Origin': '*', // Allow all origins
+        'Access-Control-Allow-Methods': 'POST', // Allow POST method
+      },
+      status: 500,
+    });
+  }
+};
 
 ```
 
