@@ -70,7 +70,7 @@ https://www.nngroup.com/articles/accessibility-inclusivity-study-guide/
 
 # Sketch ideas for frontend
 ![image](https://github.com/user-attachments/assets/93eeb37a-6c6b-43df-92ef-eef1c7d30eed)
-![image](https://github.com/user-attachments/assets/d5f635a2-63d3-4a96-bb60-60a560b894dd)
+![image](https://github.com/user-attachments/assets/5490bdc1-641a-4bfb-9d5c-36eb0e15d2e2)
 
 # User Experience
 We should strive to ensure we provide an overall good user experience for people using our site. A good way to keep a check on this is to following Nielsen's 10 Heuristics consistently: \
