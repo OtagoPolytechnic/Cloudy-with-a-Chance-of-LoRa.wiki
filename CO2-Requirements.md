@@ -61,6 +61,11 @@ Register a new device on [The Things Network Sandbox](https://au1.cloud.thething
 
 ![image](https://github.com/user-attachments/assets/23e3d278-a663-4f1f-b118-87a5b81ba7c5)
 
+Ensure that Network Settings > Advanced MAC settings frame counter is ticked.
+
+![image](https://github.com/user-attachments/assets/8073055e-1207-4e26-ac37-9295a7d5562b)
+
+
 Custom Javascript payload formatter:
 ```
 function Decoder(bytes, port) {
