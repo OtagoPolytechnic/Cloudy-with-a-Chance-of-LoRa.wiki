@@ -87,3 +87,9 @@ Kieren is wanting to make it so the ttgo stops sleeping at a certain point.
 Kieren got the TTGO to stop sleeping so we have made a plan to put our sensors on the roof on the 24th.\
 Backend/Docker needs fixed after additional routes for the API were added.\
 Frontend can have live data added once Backend issues are fixed. 
+
+## Meeting notes 03/03/25
+Today we discussed team dynamics and possible roles.\
+We also discussed ideas for the project and the direction we want to take, improvements to the website and the weather station housing.\
+Our software team (Cam, Bradley and Tylor) will start looking over the codebase.\
+Our hardware team (Sophie, Taylah and Kayla) will start playing around with the LoRa module and planning a new build for the weather station.
