@@ -9,8 +9,6 @@ _$7.25_
 
 * Link: https://www.mitre10.co.nz/shop/airflo-louvre-vent-225-x-225-mm-silver/p/436021?store=28&gStoreCode=28 
 
-------------------------------------------------------------------------------------------------------------------------------------
-
 ## Plywood
 
 Tigerply 2400 x 1200 x 12mm Non-Structural Untreated Plywood - 12mm
