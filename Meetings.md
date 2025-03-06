@@ -93,3 +93,11 @@ Today we discussed team dynamics and possible roles.\
 We also discussed ideas for the project and the direction we want to take, improvements to the website and the weather station housing.\
 Our software team (Cam, Bradley and Tylor) will start looking over the codebase.\
 Our hardware team (Sophie, Taylah and Kayla) will start playing around with the LoRa module and planning a new build for the weather station.
+
+## Meeting notes 06/03/2025
+Bradley away.\
+Taylah has been figuring out the LoRa module and starting to look into The Things Network, wants to try sending and receiving data.\
+Tylor has been speaking with the ops team to get some insight into the project, starting to figure out key passes. Has figured out how to run locally.\
+Cam has made a wireframe for a new website, is going to do a dive into the components of the website to gain more understanding.\
+Sophie has been redesigning the weather station, has created a 3d model of her idea to figure out measurements. We went up to the roof to measure the space. the design will have to be scaled down to fit the space. A shopping list of materials has been made and sent to Vaughn.\
+Kayla has been familiarising herself with the repo and wiki, has made some edits to the wiki. She has also been helping Sophie with design, speaking with Vaughn about the project direction. Will start planning our first sprint on Monday. 
