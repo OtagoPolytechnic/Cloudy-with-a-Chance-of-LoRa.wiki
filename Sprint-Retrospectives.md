@@ -1,7 +1,4 @@
-# Sprint Retrospectives
-
-**Sprint:1** 
-
+# Sprint Retrospective 1
 **Date:20/03/25**
 
 **1. Review Sprint Goal**
