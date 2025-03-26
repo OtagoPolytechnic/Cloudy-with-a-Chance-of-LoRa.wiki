@@ -23,4 +23,9 @@ You can run the weather app locally (frontend) by:
 DATABASE_URL=postgres://postgres:password@localhost:5432/weather
 NEXT_PUBLIC_API_BASE_URL=http://localhost:3000/
 
+The second .env file i used
+DATABASE_URL=postgres://postgres:mysecretpassword@localhost:5432/postgres
+NEXT_PUBLIC_API_BASE_URL=http://localhost:3000
+
+
 
