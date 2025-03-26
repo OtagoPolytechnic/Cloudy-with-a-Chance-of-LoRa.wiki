@@ -17,6 +17,10 @@ You can run the weather app locally (frontend) by:
 * It will contain a list of usernames and passwords, locate the one you need 
 * double click on the encrypted password it will copy to your clipboard for 12 seconds
 
-#.env 
-* create a .env file 
+# .env 
+* create a .env file in backend
+* Copy and paste the following : 
+DATABASE_URL=postgres://postgres:password@localhost:5432/weather
+NEXT_PUBLIC_API_BASE_URL=http://localhost:3000/
+
 
