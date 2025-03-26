@@ -17,3 +17,6 @@ You can run the weather app locally (frontend) by:
 * It will contain a list of usernames and passwords, locate the one you need 
 * double click on the encrypted password it will copy to your clipboard for 12 seconds
 
+#.env 
+* create a .env file 
+
