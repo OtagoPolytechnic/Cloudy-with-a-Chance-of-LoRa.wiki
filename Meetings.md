@@ -110,3 +110,9 @@ Bradley is trying to get the unit tests to work, some are working and some are n
 Cam has 2 prototypes for the website, had made multiple issues and will update the wiki.\
 Tylor is working alongside Cam and helping Bradley with the tests.\
 Kayla is reading up on cypress testing.
+
+## Meeting notes 31/03/25
+Sprint 2 week 2.\
+Some progress has been made, we are waiting for our supplies to build the new weather station and still figuring out the project and how everything works.\
+Cam has made the cloud robot and is working on that and the website.\
+Tylor is working through the backend stuff. 
