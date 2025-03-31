@@ -19,3 +19,5 @@ this is a step by step on how to set up basic functionality for your Lora module
 1. make a TTN account based off of how to set it up in the above documentation (The things industries)
 
 2. Get yourself a Lora Module, and in the IDE download the libraries RadioLib, and MHZ19 (caps)
+
+3. Open up File, find Preferences, click on Additional Boards Manager URLS, and add "https://espressif.github.io/arduino-esp32/package_esp32_index.json"
