@@ -7,7 +7,15 @@ https://www.thethingsindustries.com/docs/hardware/devices/models/lilygo-lora32/
 
 # LoRa 
 
+The lily-go esp32 is what we use to send data from the sensor in the weather station to the TTN account in order to get the information and send it to the website
+
 ## TTN
 its recommended to make a personal TTN account to learn how to set up your device and send data
+on here you can see the data being received from your set up tech, as well as general info about your tech.
 
-# How to Get started!
+# How to Get started! 
+this is a step by step on how to set up basic functionality for your Lora module
+
+1. make a TTN account based off of how to set it up in the above documentation (The things industries)
+
+2. Get yourself a Lora Module, and in the IDE download the libraries RadioLib, and MHZ19 (caps)
