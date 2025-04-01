@@ -54,6 +54,17 @@ We recognized the importance of optimizing the interface for mobile use. This le
 By using these user stories, we ensured that the project stayed focused on the needs of the actual users. Each story guided decisions on the interface design, data presentation, and overall functionality, helping us prioritize features that would deliver the most value and improve the user experience.
 
 
+## UX Design Research and Courses
+
+1. **[Building Products with User-Centered Design](https://www.linkedin.com/learning/ux-design-1-overview-2/building-products-with-user-centered-design?autoSkip=true&resume=false)**
+   - This course emphasizes the importance of creating products with a user-centered design approach. It covers how to research user needs, define product goals, and iterate designs based on user feedback. Understanding users' perspectives is critical to building effective and engaging products.
+
+2. **[Know Your User: Creating Personas](https://www.linkedin.com/learning/ux-design-3-creating-personas/know-your-user?autoSkip=true&resume=false)**
+   - Focused on persona creation, this course highlights how to identify user groups and create detailed personas that reflect real-world users. The personas serve as a foundation for making design decisions that resonate with target audiences, ensuring that the product meets user expectations.
+
+3. **[Prototyping Journey: UX Foundations](https://www.linkedin.com/learning/ux-foundations-prototyping-23479952/continue-your-prototyping-journey?autoSkip=true&resume=false)**
+   - This course expands on prototyping techniques, showcasing how to refine and validate ideas through interactive prototypes. It emphasizes iterative design and how prototyping helps in user testing, ultimately guiding the development of intuitive and user-friendly interfaces.
+
 
 
 ## Heuristic Evaluation
