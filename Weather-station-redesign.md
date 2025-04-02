@@ -1,4 +1,3 @@
-- for sophie to fill out 
 
 # Insp pics
 
