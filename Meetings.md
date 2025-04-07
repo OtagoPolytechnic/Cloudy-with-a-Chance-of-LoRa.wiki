@@ -118,7 +118,7 @@ Cam has made the cloud robot and is working on that and the website.\
 Tylor is working through the backend stuff. 
 
 ## Meeting notes  03/04/25
-Spring 2 week 2.\
+Sprint 2 week 2.\
 Co2 team has new code and Taylah is going to copy it.\
 Create LoRa docs.\
 Hardware order is delayed and over budget.\
@@ -129,3 +129,11 @@ Bradley's work load needs to be reduced.\
 Working on production database and getting it connected.\
 Cam is working with OPS team for the AI cloud images.\
 Front end page structure issues, Cam will fix.
+
+## Meeting notes 07/04/25
+Tylor is going to set up docs, research the live production database, he's also thinking about making an FAQ page on the website.\
+Sophie is still researching LoRa, and waiting for hardware.\
+Kayla is waiting for hardware, updating wiki and docs. Is also looking into team management.\
+Taylah has adapted the code from the co2 group, made a pull request and linked issues.\
+Bradley is still trying to get the tests done, we are going to redistribute tasks so he has something he can actually do - potentially get him to update the prettier stuff.\
+Cam has updated all his wiki stuff, added some more issues, updated the landing page and fixed some some react stuff. AI Cloud detection is coming along nicely. 
