@@ -116,3 +116,16 @@ Sprint 2 week 2.\
 Some progress has been made, we are waiting for our supplies to build the new weather station and still figuring out the project and how everything works.\
 Cam has made the cloud robot and is working on that and the website.\
 Tylor is working through the backend stuff. 
+
+## Meeting notes  03/04/25
+Spring 2 week 2.\
+Co2 team has new code and Taylah is going to copy it.\
+Create LoRa docs.\
+Hardware order is delayed and over budget.\
+Fake data has been set up.\
+Docker is running locally.\
+Front end is designed.\
+Bradley's work load needs to be reduced.\
+Working on production database and getting it connected.\
+Cam is working with OPS team for the AI cloud images.\
+Front end page structure issues, Cam will fix.
