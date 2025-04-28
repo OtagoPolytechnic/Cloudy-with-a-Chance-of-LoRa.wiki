@@ -297,5 +297,39 @@ $$ LANGUAGE plpgsql;
 ```
 ![image](https://github.com/user-attachments/assets/e29e5806-c558-4522-a824-d31c72b444fb)
 
+## Creating Fake data
+First you need to change the .env file in fullstack to the following:
+DATABASE_URL=postgres://postgres:password@localhost:5432/local_db
+NEXT_PUBLIC_API_BASE_URL=http://localhost:3000/
+
+1. open git bash terminal in /fullstack
+2. docker --version   
+this just checks if you have docker installed
+3. docker pull postgres  
+downloads latest PostgreSQL image.
+4. docker run --name local_postgres -e POSTGRES_PASSWORD=password -d -p 5432:5432 postgres   
+start PostgreSQL container 
+5. docker ps
+Check if the container is running:
+6. docker exec -it local_postgres psql -U postgres    
+This opens the PostgreSQL interactive shell
+7. CREATE DATABASE local_db;
+8. \c local_db
+
+Once you are in the database, copy the schema and functions from the wiki. 
+Next use chatgpt to generate fake data. To do this, copy and paste the schema and functions mentioned before and ask for fake data for temperature and humidity. 
+
+It should look something like this:
+
+INSERT INTO temperature (timestamp, device_id, temperature)
+SELECT 
+    NOW() - INTERVAL '1 hour' * n, 
+    'temp-humidity', 
+    ROUND((RANDOM() * 20 + 10)::numeric, 2)
+FROM generate_series(1, 100) n;
+
+continue to do this for all the other tables. 
+
+npm run dev and the front end should didplay fake data
 
 
