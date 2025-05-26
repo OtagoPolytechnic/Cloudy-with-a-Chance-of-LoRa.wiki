@@ -50,3 +50,10 @@ Roof
 
 ![image](https://github.com/user-attachments/assets/3d980016-792c-4b03-8574-6efe312667fe)
 
+Work in Progress 
+
+![Image](https://github.com/user-attachments/assets/18115813-ef16-4e64-bfb0-29f5f7d9d531)
+![Image (3)](https://github.com/user-attachments/assets/f1d7bc40-e3c6-428e-a1bf-77cb7141dc79)
+![Image (2)](https://github.com/user-attachments/assets/d0f042eb-eeb4-4637-9446-d80fd7912007)
+![Image (1)](https://github.com/user-attachments/assets/42ce7717-d739-4f7a-9563-241ccb8c001d)
+
