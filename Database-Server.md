@@ -300,6 +300,7 @@ $$ LANGUAGE plpgsql;
 ## Creating Fake data
 First you need to change the .env file in fullstack to the following:
 DATABASE_URL=postgres://postgres:password@localhost:5432/local_db
+
 NEXT_PUBLIC_API_BASE_URL=http://localhost:3000/
 
 1. open git bash terminal in /fullstack
