@@ -137,3 +137,18 @@ Kayla is waiting for hardware, updating wiki and docs. Is also looking into team
 Taylah has adapted the code from the co2 group, made a pull request and linked issues.\
 Bradley is still trying to get the tests done, we are going to redistribute tasks so he has something he can actually do - potentially get him to update the prettier stuff.\
 Cam has updated all his wiki stuff, added some more issues, updated the landing page and fixed some some react stuff. AI Cloud detection is coming along nicely. 
+
+## Meeting notes 26/05/25
+Sophie and Kayla had to rebuild roof of weather station and make a few design changes.\
+Taylah has been de-soldering and re-soldering components.\
+Tylor almost finished about page.\
+Cam has been working hard on the Cloud AI.\
+Bradley is waiting for more of the website to be done before making tests.
+
+## Meeting notes 29/05/25
+Sophie and Kayla doing some finishing touches on the build.\
+Taylah has de-soldered most parts and is working on putting them back together.\
+Tylor helped Bradley run tests.\
+Cam connected graphs and cloud AI is almost done.\
+Bradley has done some tests.\
+Almost ready for deployment
