@@ -1,3 +1,26 @@
+## Test Plan
+
+### Cypress Tests
+
+Homepage
+- Homepage loads with weather data  
+- Search bar is visible  
+- Shows hourly and 7-day forecast  
+- Displays extra weather details  
+- Shows sunrise and sunset info  
+- Displays current location and background image  
+- Navigation links work (Weather, CO₂, About)
+
+CO₂ Page
+
+- Chart loads with data  
+- Can switch to Pressure and Gas charts  
+
+Weather Page
+
+- Charts show for Temperature, Humidity, Rain, and Wind
+
+
 ## How to run tests
 
 ### Cypress
