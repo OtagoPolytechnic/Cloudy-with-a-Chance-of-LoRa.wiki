@@ -27,8 +27,10 @@ this is a step by step on how to set up basic functionality for your Lora module
 5. in that code, change the joinEUI, DevEUI, appkey, NwkKey as needed.
 
 ## The code
-the code I've provided is a bit scary to look at, and not all of it is needed, but its good to know about nevertheless,
+the code I've provided is a bit scary to look at, and not all of it is needed, but its good to know about nevertheless, shown below is the part of the code that is being sent (its just to random numbers), and then the payload formatter, that expects two random numbers.
 ![image](https://github.com/user-attachments/assets/f034b408-0768-4850-a192-dae5d449a0ea)
  
 ![image](https://github.com/user-attachments/assets/599085a8-2386-4307-93ef-af84b33ec89f)
+
+so in order to do anything else, besides sending two random numbers youd need to change those with whatever your sensor is returning.
 
