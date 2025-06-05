@@ -21,3 +21,12 @@ this is a step by step on how to set up basic functionality for your Lora module
 2. Get yourself a Lora Module, and in the IDE download the libraries RadioLib, and MHZ19 (caps)
 
 3. Open up File, find Preferences, click on Additional Boards Manager URLS, and add "https://espressif.github.io/arduino-esp32/package_esp32_index.json"
+
+4. use the code in the branch "lilygo-learning" and use the code in there
+
+5. in that code, change the joinEUI, DevEUI, appkey, NwkKey as needed.
+
+## The code
+the code I've provided is a bit scary to look at, and not all of it is needed, but its good to know about nevertheless, 
+![image](https://github.com/user-attachments/assets/599085a8-2386-4307-93ef-af84b33ec89f)
+
